@@ -125,7 +125,7 @@ Los cambios implementados serían:
   * El número de votos por región.
   * El porcentaje de votos por opción de la votación.
 El número de votos por sexo del votante.
-* Acceso a las votaciones a través de una página de bienvenida, pudiendo seleccionar de una lista de votaciones que han acabado la que quieres ver e implementando un estilo uniforme con Bootstrap en todas estas páginas.
+* Acceso a las votaciones a través de una página de bienvenida, pudiendo seleccionar de una lista de votaciones que han acabado la que quieres ver, e implementando un estilo uniforme con Bootstrap en todas estas páginas.
 * Botones para compartir los resultados de las votaciones en distintas redes sociales (como Telegram, Whatsapp y Facebook). En el caso de Telegram supuso consumir una API llamada Telegra.ph, para convertir el mensaje en un post de esa página y compartir dicho post, así permite compartir los datos de la encuesta que estés viendo en este momento. 
 * Ahora al entrar en los resultados de una votación puedas saber que porcentaje del censo ha participado en ella.
 
@@ -138,7 +138,8 @@ Para implementar las gráficas usamos chartjs, hicimos gráficas dinámicas que 
 Después implementamos los botones que permiten compartir el resultado de las gráficas en redes sociales, con la particularidad de que el de Telegram necesita consumir una API, Telegra.ph, la cuál crea un post con los datos que le das y al compartirlo en Telegram este lo reconoce como un mensaje enriquecido y lo representa con un título que sería el título de la votación que estás compartiendo, una descripción con los resultados, y un link para poder acceder a la página donde están las gráficas. 
 
 También creamos un canal de Telegram y un bot que se encargara de automáticamente compartir los resultados de las votaciones cuando estas terminan en ese canal. Lo cual nos llevo a tener que usar la API de Telegram.
-Por último, habilitamos la descarga de los resultados de una votación en PDF por medio de la implementación de un método que usa la librería reportlab de Pyhton, creando un objeto PDF al que se le van añadiendo atributos como textos o imágenes posicionándolos en el eje de la X y de la Y dentro del PDF, cuando tienes el documento completo puedes visualizarlo y descargarlo.
+
+Habilitamos la descarga de los resultados de una votación en PDF por medio de la implementación de un método que usa la librería reportlab de Pyhton, creando un objeto PDF al que se le van añadiendo textos o imágenes posicionándolos en el eje de la X y de la Y dentro del PDF. Cuando tienes el documento completo puedes visualizarlo y descargarlo.
 
 Nos gustaría destacar que se ha integrado decide con Travis y Heroku, teniendo por lo tanto una herramienta de integración continua que se comunica con la herramienta de despliegue para ir desplegando cada vez que se actualizaban la rama master o develop de nuestro grupo de trabajo.
 
