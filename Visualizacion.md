@@ -143,7 +143,7 @@ Habilitamos la descarga de los resultados de una votación en PDF por medio de l
 
 Nos gustaría destacar que se ha integrado decide con Travis y Heroku, teniendo por lo tanto una herramienta de integración continua que se comunica con la herramienta de despliegue para ir desplegando cada vez que se actualizaban la rama master o develop de nuestro grupo de trabajo.
 
-Por último, nuestro grupo ha realizado la integración del trabajo de todos los equipos que pertenecían a la organización GIRATINA, resultando una implementación completa del trabajo de todos los grupos de esta integración.
+Por último, nuestro grupo ha realizado la integración de nuestro trabajo con todos los equipos que pertenecían a la organización GIRATINA, resultando una implementación completa del trabajo de todos los grupos de esta integración.
 
 ## Visión global del proceso de desarrollo
 El proyecto comenzó con una reunión de todos los equipos, la cual serviría como punto de partida para conocernos y a su vez valorar las posibles integraciones teniendo en cuenta los módulos en los que se dividía este y ver como trabajaríamos todos dentro de Github. Creímos oportuno que lo mejor sería hacer un “fork” del repositorio y trabajar según la metodología Gitflow. 
