@@ -7,18 +7,100 @@
 
 ## Secciones
 
-1. [Indicadores del Proyecto](https://github.com/EGC-GIRATINA/decide/wiki/votacion/Indicadores-del-Proyecto)
-2. [Integracion con Otros Equipos](https://github.com/EGC-GIRATINA/decide/wiki/votacion/Integracion-con-Otros-Equipos)
-3. [Descripcion del Sistema](https://github.com/EGC-GIRATINA/decide/wiki/votacion/Descripcion-del-Sistema)
-4. [Vision Global del Proceso de Desarrollo](https://github.com/EGC-GIRATINA/decide/wiki/votacion/Vision-Global-del-Proceso-de-Desarrollo)
-5. [Entorno de Desarrollo](https://github.com/EGC-GIRATINA/decide/wiki/votacion/Entorno-de-Desarrollo)
-6. [Gestiond de Incidencias](https://github.com/EGC-GIRATINA/decide/wiki/votacion/Gestion-de-Incidencias)
-7. [Gestion del Codigo Fuente](https://github.com/EGC-GIRATINA/decide/wiki/votacion/Gestion-del-Codigo-Fuente)
-8. [Gestion de la Construccion e Integracion Continua](https://github.com/EGC-GIRATINA/decide/wiki/votacion/Gestion-de-la-Construccion-e-Integracion-Continua)
-9. [Gestion de Liberaciones, Despliegue y Entregas](https://github.com/EGC-GIRATINA/decide/wiki/votacion/Gestion-de-Liberaciones,-Despliegue-y-Entregas)
-10. [Ejercicio de Propuesta de Cambio](https://github.com/EGC-GIRATINA/decide/wiki/votacion/Ejercicio-de-Propuesta-de-Cambio)
-11. [Conclusiones y Trabajo Futuro](https://github.com/EGC-GIRATINA/decide/wiki/votacion/Conclusiones-y-Trabajo-Futuro)
+1. Indicadores del Proyecto
+2. Integración con Otros Equipos
+3. Descripción del Sistema
+4. Visión Global del Proceso de Desarrollo
+5. Entorno de Desarrollo
+6. Gestión de Incidencias
+7. Gestión del Bodigo Fuente
+8. Gestión de la Construcción e Integración Continua
+9. Gestión de Liberaciones, Despliegue y Entregas
+10. Ejercicio de Propuesta de Cambio
+11. Conclusiones y Trabajo Futuro
 
+# 1. Indicadores del proyecto
+| Miembro del equipo | Horas| Commits| LoC | Test| Incremento|
+| :------- | :------: | :-----: | :-------: | :------: | :-----: 
+| [Recio Real, Manuel](https://github.com/ManuelRecio)    | X | X   | X | X | X |
+| [De la Cruz Charro, Juan Antonio](https://github.com/Juanant1998)   | X | X   | X | X | X |
+| [Minuesa Reyes, Jose Manuel](https://github.com/Minuke) | X | X   | X | X | X |
+
+
+La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
+
+- Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
+- LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
+- Test: solo contar los test realizados por el equipo nuevos
+- Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
+- Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
+
+# 2. Integración con otros equipos
+
+# 3. Descripción del Sistema
+
+# 4. Visión global del entorno de desarrollo
+
+# 5. Entorno de desarrollo
+
+Todos compartimos el mismo fichero de configuración en el repositorio común (requirements.txt) para poner en funcionamiento el proyecto:
+
+- Django==2.0
+- pycryptodome==3.6.6
+- djangorestframework==3.7.7
+- django-cors-headers==2.1.0
+- requests==2.18.4
+- django-filter==1.1.0
+- psycopg2==2.7.4
+- django-rest-swagger==2.2.0
+- coverage==4.5.2
+- django-nose==1.4.6
+- jsonnet==0.12.1
+
+Para poner en funcionamiento el proyecto Decide cada uno de los miembros del grupo hemos tenido que instalar y configurar postgres en cada uno de nuestros ordenadores, para ello creamos un rol que se llama 'decide' y le damos permisos para crear una base de datos llamada también 'decide'. Luego instalamos todo lo necesario presente en el fichero requirements.txt y para ello ejecutamos el comando `pip install -r requeriments.txt`. Ademas también tenemos que configurar el archivo `'/decide/local_settings.py'` tal y como vimos en la practica de configuración de Decide. Una vez hecho esto tenemos que crearnos un superusario con el comando `python3 ./manage.py createsuperuser` e introducimos las credenciales.
+
+Para crear el entorno virtual nos dirigimos a '/decide/decide' y ejecutamos el comando: `python3 -m venv <nombre>`. Una vez creado nos vamos dentro del carpeta creada y nos metemos en la carpeta 'bin', usando `cd bin`  y ejecutamos el comando `source activate` (para salir del entorno virtual, debemos utilizar el comando `exit`). Tras eso, nos dirigimos a la carpeta en la que se encuentra Decide y ejecutamos `python3 ./manage.py makemigratons`, `python3 ./manage.py migrate` y `python3 ./manage.py runserver`.
+
+El **IDE** que hemos usado ha sido el mismo para todos los miembros del equipo el cual ha sido _Visual Studio Code_, usando todos una maquina virtual con imagen de _Ubuntu_ (version 18.04)
+
+# 6. Gestión de incidencias
+
+Las incidencias en nuestro proyecto pueden surgir por el desarrollo del subsistema votación, de la integración con otros sistemas, depuración o refactorización del código. El proceso de incidencia sigue estos pasos:
+
+1. Identificación de la incidencia.  
+1. Documentar la incidencia lo máximo que se pueda con informes de error y posibles causas.  
+1. Evolución de la incidencia.  
+1. Cierre de la incidencia.  
+
+**DESARROLLO DE UNA INCIDENCIA:**
+***
+
+
+- Cuando un usuario encuentra una _incidencia_, lo primero que debe hacer es dejar constancia de la misma, aportando documentación y posibles causas por las que dicha incidencia ocurre. Luego esa _incidencia_ es asignada al usuario o usuarios responsables y se marca una prioridad que puede ser baja, media o alta, teniendo mayor preferencia aquellas _incidencias_ con una etiqueta de prioridad alta, y una preferencia mas baja aquellas _incidencias_ con una etiqueta de prioridad baja. 
+
+- Una _incidencia_ empieza siempre en la columna "To Do", cuando empieza a ser desarrollada se mueve a la columna "In progress" y cuando se acaba dicha incidencia se mueve hacia la columna "Done".
+
+- Si durante el desarrollo de la _incidencia_ surgen nuevos problemas, hay que ir comentándolo en la tarea de dicha _incidencia_, para dejar constancia y para que otros miembros del grupo vean los problemas y puedan ayudar en caso de que el usuario responsable no sea capaz de solucionar el error. 
+
+- Una vez que la _incidencia_ se ha solucionado, documentar que pasos se ha llevado a cabo para su solución por si en algún futuro le vuelve a ocurrir la misma _incidencia_ a otro usuario que le sirva de apoyo y pueda completar la tarea mucho mas rápido.
+
+- En el caso de que sea un incidencia relacionada con otro subsistema, solo realizar los dos primeros pasos.
+
+
+
+# 7. Gestión del Código fuente
+
+Nuestro método para la gestión del código fuente esta basado en GitFlow, con diferencias para aplicarlo a nuestro modelo de gestión.
+
+A raíz de la rama máster se ha creado una rama "**Votacion-develop**" de la cual surgirán todas las ramas de desarrollo del proyecto, asignando un nombre propio a cada una con el siguiente el patrón: "**Votacion-Usuario-feature**", donde Usuario es el nombre del desarrollador y feature es la característica nueva que implementa.
+
+Los pasos a seguir para un desarrollador (llamemos a este usuario Usuario) que quiere implementar una funcionalidad nueva en el sistema (llamemos a esa funcionalidad votación dicotomica) son las siguientes: 
+
+**1.** Crear una rama a partir de la rama Votacion-develop, llamada "Votacion-usuario-VotacionDicotomica".  
+**2.** Cuando acabe de implementar su funcionalidad, y ésta se haya probado adecuadamente, hacer un push y mergear con la rama Votacion-develop.  
+**3.** Probar que funciona en la rama Votacion-develop y solucionar los conflictos o errores que se puedan generar (Si todo se ha hecho correctamente, no debería haberse generado ningún conflicto o error).  
+  
+_Cuando su sistema este completo y no tenga errores_, mergear la rama Votacion con la rama Master.
 
 # 8. Gestión de la Construcción e Integración Continua
 ## Gestión de la Construcción
@@ -57,3 +139,80 @@ Cuando nuestra build no pasa las pruebas de Travis, podemos encontrar 3 tipos de
 * `Errored`: La build ha fallado antes de llegar a la fase de Script.
 * `Failed`: La build ha fallado durante la fase de Script
 * `Cancelled`: El usuario ha cancelado la ejecución.
+
+# 9: Gestión de liberaciones, despliegues y entregas
+
+# Gestión del despliegue
+Para la gestión del despliegue, utilizamos Heroku.
+
+## ¿Qué es Heroku?
+Heroku es una plataforma como servicio (PaaS) que nos permite construir y operar con nuestras operaciones directamente en la nube. Además, puede funcionar de manera conjunta a Travis CI para asegurar una integración contínua completa: Al desplegar en nuestro repositorio, Travis empezará a analizar el build asociado, y si es correcto mandará a Heroku el despliegue de la aplicación.
+
+## Como configurar Heroku
+Primero, vamos a ver cómo configurar heroku sin la integración con Travis.
+
+### Paso 1. Crear la aplicación
+Lo primero es crear la aplicación en la que desplegaremos nuestro sistema. Esto podemos hacerlo directamente desde la consola de comandos, haciendo: 
+
+`cd ruta_de_nuestro_repositorio`
+
+`heroku create "nombre_deseado"`
+
+Con esto, previo inicio de sesión en Heroku, se nos creará una aplicación con el nombre que hayamos escogido, y se asociará automáticamente a nuestro repositorio.
+
+Paso 2. Procfile
+
+Heroku necesita un Procfile para funcionar. En este archivo, se pueden definir muchas cosas, como el servidor web de la aplicación, cosas que ejecutar antes del despliegue de la misma... A continuación, vemos un ejemplo de Procfile:
+![image](https://user-images.githubusercontent.com/43990163/72209732-cd832080-34b1-11ea-9a7b-ee0081890567.png)
+
+Paso 3. Desplegar Decide
+
+Una vez hechos los pasos anteriores, desplegar en Heroku es tan fácil como ejecutar:
+
+`git push heroku master`
+
+Y con este comando se desplegará, desde la rama master de nuestro proyecto, la aplicación.
+NOTA: Si quisieramos desplegar desde otra rama distinta de nuestro repositorio, podríamos hacerlo usando:
+
+`git push heroku rama_distinta:master`
+
+Paso 4. Terminar configuración de Decide
+
+Una vez tengamos desplegado decide en Heroku, observaremos que no tenemos ninguna cuenta de administrador, por lo que no podremos loguearnos dentro del sistema. Para solucionar esto, es necesario crear una, y podemos hacer eso mismo desde la consola de comandos, accediendo a:
+
+`$ heroku run -a nombre-app bash`
+
+`$ ./decide/manage makemigrations`
+
+`$ ./decide/manage migrate`
+
+`$ ./decide/manage createsuperuser`
+
+Con esto, accederemos a la consola de la aplicación y crearemos un superusuario que nos permitirá ejecutar nuestra labor de administrador correctamente.
+
+## Integración con Travis.
+
+Para integrar Travis y Heroku, es necesario realizar una serie de cambios, tanto en nuestro .travis.yml como en el archivo settings.py encontrado dentro de ./decide/decide.
+
+### Archivo .travis.yml
+En este archivo necesitaremos añadir, como mínimo, el nombre de nuestra aplicación en Heroku, el proveedor del servicio de despliegue (heroku), la estrategia a seguir (Git), y una api key que conectará las dos aplicaciones. A continuación, un ejemplo de un archivo .travis.yml:
+
+![image](https://user-images.githubusercontent.com/43990163/72209832-315a1900-34b3-11ea-982d-8166f9e9afdd.png)
+
+Además de lo anteriormente mencionado, el apartado On: Branch: permite seleccionar qué ramas son las que, al tener un build válido, deben ser desplegadas en Heroku.
+NOTA: La api key se añade automáticamente al archivo .travis.yml si ejecutamos el siguiente comando:
+`travis encrypt $(heroku auth:token) --add deploy.api_key` (Primero debemos haber creado la aplicación Heroku, para ello, podemos seguir los pasos que vimos anteriormente en la guía de despliegue sin integración con Travis).
+
+### Archivo settings.py
+
+En este archivo, será necesario ejecutar varios cambios, que citamos a continuación (los cambios han sido sacados de nuestro commit para permitir la integración entre Travis y Heroku):
+![image](https://user-images.githubusercontent.com/43990163/72209872-d4129780-34b3-11ea-9c63-3d0279b0b8dc.png)
+
+### Archivo travis_local_settings.py
+Necesitaremos, por último, crear este archivo. Como base, podemos usar el archivo local_settings.py, encontrado dentro de ./decide.
+
+Una vez hayamos efectuado estos cambios, tan sólo debemos hacer un commit con los cambios y subirlos al repositorio, y dejar que Travis haga el resto. Una vez el despliegue se haya ejecutado correctamente, debemos remitirnos al paso 4 de la guía de Heroku sin integración con Travis para terminar de configurar Decide.
+
+# 10. Ejercicio de propuesta de cambio
+
+# 11. Conclusiones y trabajo futuro
