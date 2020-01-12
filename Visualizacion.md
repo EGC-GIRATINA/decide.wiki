@@ -99,9 +99,9 @@ La última parte del proyecto está realizada por Antonio Picón Mora y Santiago
 | Cabello López, Tomás    | Contenido | Contenido | Contenido | Vista del resultado de las votaciones a través de la plataforma Telegram|
 | Esteban Castrillo, Álvaro    | Contenido | Contenido | Contenido | Vista del resultado de las votaciones a través de la plataforma Telegram |
 | León González, Anastasio Rafael     | Contenido | Contenido | Contenido | Descarga de resultados en PDF |
-| Martín Gómez, Santiago    | Contenido | Contenido | Contenido | Realización de gráficas|
+| Martín Gómez, Santiago    | Contenido | 3| 140 | Realización de gráficas|
 | Muñiz Peña, José Manuel     | Contenido  |Contenido | Contenido | Bootstrap y realización de la página de inicio |
-| Picón Mora, Antonio      | Contenido | Contenido | Contenido | Realización de gráficas |
+| Picón Mora, Antonio      | Contenido | Contenido | 180| Realización de gráficas |
 
 
 ### Integración con otros equipos
