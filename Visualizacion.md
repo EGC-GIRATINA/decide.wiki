@@ -7,20 +7,21 @@
 * Milestone: M3
 
 ## Miembros del equipo
-Cabello López,Tomás (Asistencia)
-Esteban Castrillo,Álvaro (Asistencia)
-León González,Anastasio Rafael (Asistencia)
-Martín Gómez,Santiago (Intermedio)
-Muñiz Peña,José Manuel (Organización)
-Picón Mora,Antonio (Asistencia)
+* Cabello López,Tomás (Asistencia)
+* Esteban Castrillo,Álvaro (Asistencia)
+* León González,Anastasio Rafael (Asistencia)
+* Martín Gómez,Santiago (Intermedio)
+* Muñiz Peña,José Manuel (Organización)
+* Picón Mora,Antonio (Asistencia)
 
 ## Enlaces de interés
 * Repositorio de código:[]
 * Sistema desplegado: 
+
 # Documentos a los que se hará referencia
-* Acta fundacional : [https://drive.google.com/file/d/1b1SAN0x16AVMrveRFupLTP7H46QW5Zoc/view?usp=sharing]
-* Anexo 1: [https://drive.google.com/file/d/1ydnNL7S9myFsGvEFaFAsU1JrjR4lKReW/view?usp=sharing]
-* Anexo 2: [https://drive.google.com/file/d/1XI45OVo0-lwvp3-_Dz90uy-vrp9l-Yt0/view?usp=sharing]
+* [Acta fundacional](https://drive.google.com/file/d/1b1SAN0x16AVMrveRFupLTP7H46QW5Zoc/view?usp=sharing)
+* [Anexo 1](https://drive.google.com/file/d/1ydnNL7S9myFsGvEFaFAsU1JrjR4lKReW/view?usp=sharing)
+* [Anexo 2](https://drive.google.com/file/d/1XI45OVo0-lwvp3-_Dz90uy-vrp9l-Yt0/view?usp=sharing)
 
 ## Resumen ejecutivo
 
