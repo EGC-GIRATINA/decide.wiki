@@ -8,14 +8,7 @@ La última parte del proyecto está realizada por Antonio Picón Mora y Santiago
 
 ### Indicadores del proyecto 
 
-Miembro del equipo | Horas | Commits | LoC | Incremento
--- | --
-Cabello López, Tomás | | | | Vista del resultado de las votaciones a través de la plataforma Telegram
-Esteban Castrillo, Álvaro | | | | Vista del resultado de las votaciones a través de la plataforma Telegram
-León González, Anastasio Rafael | | | | Descarga de resultados en PDF
-Martín Gómez, Santiago | | | | Realización de gráficas
-Muñiz Peña, José Manuel | | | | Bootstrap y realización de la página de inicio
-Picón Mora, Antonio | | | | Realización de gráficas
+
 
 
 ### Integración con otros equipos
