@@ -61,10 +61,18 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 - Incremento: Principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
 # 2. Integración con otros equipos
+El término "integración" hace referencia a una actividad de desarrollo de software que combina componentes de software diferentes en un sistema común. La integración deriva en su complejidad por el tamaño de cambios realizados en cada uno de los sistemas. Además, si dependemos directamente de otro módulo para completar nuestra implementación, su nivel de necesidad aumenta considerablemente. En nuestro sistema (giratina) hemos decido realizar una integración conjunta entre todos los módulos que lo componen independientemente de la necesidad, es decir, puede que el módulo censo no dependa directamente de votación, pero decidimos unir los sistemas para aumentar las funcionalidad general del proyecto.
+
+En cuanto a la integración directa, el módulo de almacenamiento nos solicitó  permisos para integración directa. 
 
 # 3. Descripción del Sistema
+Decide es una plataforma virtual donde podemos gestionar múltiples votaciones. Podemos crear votaciones, registrarlas en un censo concreto, habilitarla y cerrarla en cualquier momento. La variedad de posibilidades para diseñar las distintas votaciones enriquecen nuestro sistema, de tal forma que podemos diseñar preguntas simple de si y no como respuesta, hasta cuestiones complejas con múltiples respuestas.
+
+El sistema se desarrolla en la plataforma administrador de Django, y el lenguaje implementado para su desarrollo ha sido Python3. 
 
 # 4. Visión global del entorno de desarrollo
+
+El proceso de desarrollo se ha visto en distintas fases, de las cuales la relación objetivo – tiempo no ha sido la mas satisfactoria posible. El proceso contiene una finalidad objetiva con el fin de conseguir el cambio propuesto a implementar. El control de versiones es indispensable para el buen desarrollo del mismo. La herramienta empleada para ello ha sido el sistema de repositorios GitHub. La implementación del proyecto se ha llevado a cabo por el administrador Django y el lenguaje usado para ello ha sido Python3. Los cambios se han desarrollado de forma local, de esta forma podemos comprobar la compatibilidad del código implementado con el sistema, así no añadimos código innecesario al sistema. Conforme avanzamos, realizamos los commits pertinentes.
 
 # 5. Entorno de desarrollo
 
@@ -264,4 +272,31 @@ Una vez hayamos efectuado estos cambios, tan sólo debemos hacer un commit con l
 
 # 10. Ejercicio de propuesta de cambio
 
+
+Analizaremos todos los pasos que hay que seguir en nuestro proyecto para poder llevar a cabo un cambio y añadir una nueva funcionalidad al propio sistema. Todos los pasos que abarcamos desde la propia propuesta de cambio, alabada por el equipo de desarrollo, hasta su completa implementación al final del proceso.
+
+El equipo crea un repositorio para gestionar las versiones y controlar el procedimiento. En GitHub podemos “forkear” y luego clonar un repositorio ya existente con la última versión de nuestro sistema, listo para añadir nuevas funcionalidades. 
+
+La herramienta usada para gestionar el código es VisualStudio (con Python3) y un entorno virtual donde arrancar el servidor en localhost:8000. Con la configuración apropiada del local_settings.py ya podemos desplegar para comprobar que los cambios aplicados en el código de nuestro sistema. Aquí aplicamos un proceso iterativo: Si el cambio aplicado produce un resultado objetivo, podemos dar por concluido el proceso de programación, si no, debemos volver al entorno de desarrollo anteriormente mencionado para ejecutar un nuevo proceso de programación que acabe consiguiendo el cambio  deseado inicialmente. 
+
+Una vez obtenido el cambio el proceso es bastante mecánico. Debemos actualizar nuestro repositorio para poder configurar la última versión del proyecto en cuestión.  Además en este proceso añadiremos una serie de pruebas que se ejecutarán con la herramienta Travis. Estas pruebas son archivos python, cuando utilizamos Heroku como herramienta de despliegue, accedemos mediante Travis, ejecuta estos archivos de prueba y dará una valoración de las mismas, donde se verán si son o no los resultados esperados por estas. 
+
+En caso de “luz verde”, Heroku desplegará la ultima versión de nuestro sistema en ese commit y ya estará nuestra aplicación lista con el cambio propuesto implantado.
+
+
+
+No todos los cambios son iguales
+
+El proceso de cambio descrito anteriormente es a groso modo, un proceso general de cambio, aplicable a cualquiera, pero debemos tener precaución en este aspecto. El tamaño del cambio propuesto es una propiedad a tener en cuenta cuando valoramos esta posibilidad. Si el tamaño excede, los tiempos cambian considerablemente y los problemas que podemos encontrar a lo largo del desarrollo aumentan exponencialmente. En tal caso, una solución posible es la subdivisión de la misma en tareas mas simples a repartir entre todo el equipo de desarrollo. Esto a priori simplifica el cambio y consigue reducir el coste de tiempo y el conflicto.
+
+Todo lo que ganamos dividiendo el cambio en varias tareas también se pierde a nivel de integración. Ahora tenemos que interactuar con el resto de miembros y sus respectivos cambios, cada miembro irá “commiteando” en su rama personal para después “pullrequest” a la rama master con el fin de unificar todas las subtareas en el cambio que originariamente se propuso.
+
+Aquí se puede apreciar mucho mejor el significado de Integración Continua, aplicando sus reglas para poder llevar a cabo esta nueva funcionalidad de la mejor forma posible, interactuando correctamente con el resto del equipo evitando pisar otras versiones posteriores y no “aplastar” el código de otra subtarea diferente.
+
+En estos commits debemos añadir como en el caso de una tarea simple una serie de pruebas a validar por Travis, cuando esté el proyecto en “luz verde” podemos mergear a master para unificar las diferentes partes de la tarea original. Aplicamos los mismos pasos y desplegamos en Heroku el proyecto actualizado con la nueva funcionalidad implementada.
+
 # 11. Conclusiones y trabajo futuro
+
+Las conclusiones finales sobre el trabajo realizado son bastantes positivas respecto al método de gestión que hemos usado a lo largo de su desarrollo. Aprendimos nuevas técnicas de gestión de tareas, además de poner en práctica el proceso de integración. La integración es sumamente importante cuando se trabaja con grandes proyectos y sobre todo con distintos equipos de trabajo, como ha pasado en nuestro caso. Con ello hemos descubierto que la limpieza y la buena gestión en las versiones del repositorio son básicas para el correcto planteamiento y posterior desarrollo de un buen proyecto software.
+
+En cuanto al trabajo futuro, en caso de querer añadir futuras funcionalidades, el trabajo realizado nos servirá de base para ejecutar cualquiera de las mismas, siempre respetando los métodos de gestión y configuracón aprendidos.
