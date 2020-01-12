@@ -96,7 +96,7 @@ A raíz de la rama máster se ha creado una rama "**Votacion-develop**" de la cu
 
 Los pasos a seguir para un desarrollador (llamemos a este usuario Usuario) que quiere implementar una funcionalidad nueva en el sistema (llamemos a esa funcionalidad votación dicotomica) son las siguientes: 
 
-**1.** Crear una rama a partir de la rama Votacion-develop, llamada "Votacion-usuario-VotacionDicotomica".  
+**1.** Crear una rama a partir de la rama Votacion-develop, llamada "Votacion-Usuario-VotacionDicotomica".  
 **2.** Cuando acabe de implementar su funcionalidad, y ésta se haya probado adecuadamente, hacer un push y mergear con la rama Votacion-develop.  
 **3.** Probar que funciona en la rama Votacion-develop y solucionar los conflictos o errores que se puedan generar (Si todo se ha hecho correctamente, no debería haberse generado ningún conflicto o error).  
   
