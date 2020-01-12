@@ -15,7 +15,7 @@
 * Picón Mora,Antonio (Asistencia)
 
 ## Enlaces de interés
-* [Repositorio de código](https://github.com/EGC-GIRATINA/decide)
+* [Repositorio de código](https://github.com/EGC-GIRATINA/decide.git)
 * Sistema desplegado: 
 
 # Documentos a los que se hará referencia
