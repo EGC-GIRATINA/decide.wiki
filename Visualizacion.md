@@ -69,7 +69,7 @@ Quedamos con los otros miembros del equipo de cara a conocernos y plantearnos de
 _a. Acuerdo 2019-03-01: Redacción del acuerdo formal de integración._
 
 Se toma la de decisión de en qué parte integrarnos con el resto de los grupos. Se envía un documento por correo a los miembros de almacenamiento que es con quien tenemos la intención de integrarnos.
-Se adjunta un documento con toda la información y con la aceptación a nuestra propuesta. (Anexo 1)
+Se adjunta un documento con toda la información y con la aceptación a nuestra propuesta. ([Anexo 1](https://drive.google.com/file/d/1ydnNL7S9myFsGvEFaFAsU1JrjR4lKReW/view?usp=sharing))
 
 # Acta 2020-04
 **1. Asistentes**
@@ -84,7 +84,7 @@ Se adjunta un documento con toda la información y con la aceptación a nuestra 
 
 _a. Acuerdo 2020-04-01: Solución al rechazo de última hora a la integración del otro grupo._
 
-Tras cambiar de parecer el grupo con el que queríamos integrarnos y no proporcionarnos los datos que habíamos pactado se intentará asumir esa parte del proyecto entre los miembros del equipo. Se adjunta el documento en el que se ve el rechazo por parte del otro grupo. (Anexo 2)
+Tras cambiar de parecer el grupo con el que queríamos integrarnos y no proporcionarnos los datos que habíamos pactado se intentará asumir esa parte del proyecto entre los miembros del equipo. Se adjunta el documento en el que se ve el rechazo por parte del otro grupo. ([Anexo 2](https://drive.google.com/file/d/1XI45OVo0-lwvp3-_Dz90uy-vrp9l-Yt0/view?usp=sharing))
 
 # Documentación del proyecto
 
@@ -109,10 +109,11 @@ La última parte del proyecto está realizada por Antonio Picón Mora y Santiago
 
 ### Integración con otros equipos
 
-* Decide-giratina-almacenamiento: La integración con este equipo no se pudo dar al final debido a que a última hora decidieron que los datos que nos iban a proporcionar al final no lo han hecho y hemos tenido que encargarnos nosotros de esa parte.
+* **Decide-giratina-almacenamiento:** La integración con este equipo no se pudo dar al final debido a que a última hora decidieron que los datos que nos iban a proporcionar al final no lo han hecho y hemos tenido que encargarnos nosotros de esa parte.
 La integración estaba basada sobre todo en la proporción de ciertos datos de los votantes, por su parte, como el sexo, la edad, o la ciudad-región o la hora de votación para que con estos datos poder hacer gráficas clasificatorias en las que se podría clasificar a los votantes y así poder saber que vota de promedio la gente en función de esos datos. El dato de la hora nos serviría también para saber el número de votantes hasta esa punta y así tener idea del % de votantes que han acudido a las “urnas virtuales”.
 
-* En los anexos 1 se muestra el documento en el que se habla del acuerdo que se había realizado con el otro grupo y en el anexo 2 se indica el cambio de decisión del otro grupo respecto a la integración y los motivos por lo que lo hacen.
+* En el [Anexo 1](https://drive.google.com/file/d/1ydnNL7S9myFsGvEFaFAsU1JrjR4lKReW/view?usp=sharing)
+ se muestra el documento en el que se habla del acuerdo que se había realizado con el otro grupo y en el [Anexo 2](https://drive.google.com/file/d/1XI45OVo0-lwvp3-_Dz90uy-vrp9l-Yt0/view?usp=sharing) se indica el cambio de decisión del otro grupo respecto a la integración y los motivos por lo que lo hacen.
 
 
 * No hemos podido integrarnos con otros equipos ya que para visualización lo ideal sería integrarse con el equipo de postprocesado, pero en el grupo de Giratina, al no haber este equipo hemos intentado realizar esa parte entre el grupo. A su vez también hemos hecho parte que equivaldría al trabajo del grupo correspondiente a votación.
@@ -160,7 +161,8 @@ Para tratar el tema de las integraciones se realizó un documento común para to
 
 El grupo al que se le hacía la demanda, tras discutir entre ellos y tomar una decisión, tenían que responder rellenando el mismo documento los campos que le correspondían aceptando o rechazando la solicitud. También tendrían la posibilidad de rellenar un campo de otras observaciones en el que podrían reflejar los motivos del rechazo o alguna aclaración sobre la propuesta. 
 
-El documento anexo1, hace referencia a esto también. En él, en concreto, habla de una petición del grupo de visualización solicitando al grupo de almacenamiento, el sexo, la ciudad y la edad de los votantes, y de como ellos aceptan la propuesta y optan por incluir en su aportación la IP del votante y la hora en la que vota. 
+El documento [Anexo 1](https://drive.google.com/file/d/1ydnNL7S9myFsGvEFaFAsU1JrjR4lKReW/view?usp=sharing)
+, hace referencia a esto también. En él, en concreto, habla de una petición del grupo de visualización solicitando al grupo de almacenamiento, el sexo, la ciudad y la edad de los votantes, y de como ellos aceptan la propuesta y optan por incluir en su aportación la IP del votante y la hora en la que vota. 
 Dentro del repositorio cada grupo podría crear las issues que quisiera siempre y cuando estas siguieran el modelo establecido en las clases de teoría, en caso de afectar a otros grupos, ya que esto supondría una uniformidad dentro del proyecto a pesar de no tener unas plantillas preestablecidas en sí. Además de la asignación a al menos un miembro de ese equipo y el correspondiente aviso mediante un correo electrónico para poder solventar el problema cuanto antes. 
 En todos los casos las issues creadas tendrán una label, en función del equipo que seas, la cual se usará a modo identificativo dentro del repositorio, y el nombre del equipo, entre corchetes, al principio del nombre de esta.
 
