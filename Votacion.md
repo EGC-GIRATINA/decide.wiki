@@ -47,7 +47,7 @@ Se habló de las dificultades que habíamos tenido a la hora de hacer nuestras t
 # 1. Indicadores del proyecto
 | Miembro del equipo | Horas| Commits| Issues | LoC | Test| Incremento|
 | :------- | :------: | :-----: | :-------: | :------: | :-----: | :-----: 
-| [Recio Real, Manuel](https://github.com/ManuelRecio)    | X | X | X  | X| X | X |
+| [Recio Real, Manuel](https://github.com/ManuelRecio)    | 30 | 0 | 4  | 0| 0 | X |
 | [De la Cruz Charro, Juan Antonio](https://github.com/Juanant1998)   | 60 | 21   | 4 | ~120 | 4 | Votaciones binarias |
 | [Minuesa Reyes, Jose Manuel](https://github.com/Minuke) | 30 | 0  | 6 | 0 | 0 | X |
 
