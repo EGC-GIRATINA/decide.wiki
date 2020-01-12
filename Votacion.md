@@ -29,9 +29,9 @@ A continuación se muestran las reuniones del equipo para organizar y desarrolla
 
 En la reunión se llevaron a cabo los siguientes puntos:
 
-Organización y división las tareas del proyecto de manera equitativa. 
-Lectura de documentación y aclaración de conceptos del proyecto.
-Formas de gestionar la coordinación con otros equipos.
+* Organización y división las tareas del proyecto de manera equitativa.   
+* Lectura de documentación y aclaración de conceptos del proyecto.  
+* Formas de gestionar la coordinación con otros equipos.  
 
 
 **Reunión 2 - posterior M1:**
