@@ -17,11 +17,8 @@
 ## Enlaces de interés
 * [Repositorio de código](https://github.com/EGC-GIRATINA/decide.git)
 * [Sistema desplegado]()
-
-## Documentos a los que se hará referencia
 * [Acta fundacional](https://drive.google.com/file/d/1b1SAN0x16AVMrveRFupLTP7H46QW5Zoc/view?usp=sharing)
-* [Anexo 1](https://drive.google.com/file/d/1ydnNL7S9myFsGvEFaFAsU1JrjR4lKReW/view?usp=sharing)
-* [Anexo 2](https://drive.google.com/file/d/1XI45OVo0-lwvp3-_Dz90uy-vrp9l-Yt0/view?usp=sharing)
+
 
 ## Actas de reuniones
 
