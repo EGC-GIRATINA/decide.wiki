@@ -96,7 +96,7 @@ La última parte del proyecto está realizada por Antonio Picón Mora y Santiago
 
 | Miembros del Equipo | Horas  |Commits | LoC | Incremento
 | ------------- | ------------- | ------------- | ------------- | -------------  |
-| Cabello López, Tomás    | Contenido | Contenido | Contenido | Compartición de resultados en distintas redes sociales|
+| Cabello López, Tomás    | 41| 8| 136| Compartición de resultados en distintas redes sociales, añadir atributos a la clase del modelo Usuario, añadir queries al controlador de visualizer para sacar datos de las votaciones, actualizar la vista visualizer para que se muestren los nuevos datos|
 | Esteban Castrillo, Álvaro    | Contenido | Contenido | Contenido | Creación de canal en Telegram con envío automático de resultados |
 | León González, Anastasio Rafael     | Contenido | Contenido | Contenido | Descarga de resultados en PDF |
 | Martín Gómez, Santiago    | 37| 3| 160| Realización de gráficas|
