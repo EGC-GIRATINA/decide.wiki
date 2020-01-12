@@ -142,7 +142,31 @@ Cuando nuestra build no pasa las pruebas de Travis, podemos encontrar 3 tipos de
 
 # 9: Gestión de liberaciones, despliegues y entregas
 
-# Gestión del despliegue
+## Gestión de liberaciones y entregas 
+Para las liberaciones y entregas del proyecto, seguimos el esquema de milestones que nos da la asignatura, marcando así cuatro fechas importantes:
+1. M0: Inscripción de los grupos
+ * V 18 Oct
+1. M1: Sistema funcionando con incremento
+ * L 21 Oct
+2. M2: Taller de automatización
+ * Semana del 16 de Diciembre 
+3. M3: Entrega y defensa de proyectos
+ * Lunes 13 de Enero 
+4. M4: Mejoras
+ * 31 Enero 
+
+Para cada una de esos milestones, se preparará una versión del proyecto, correctamente anotada para identificarla.
+
+### Nombrado de los entregables
+Para nombrar los entregables, usamos el siguiente esquema:
+
+DD-MM_MX_Votacion_giratina
+
+Donde:
+* DD representa el día de la entrega
+* MM representa el mes de la entrega
+* X representa el milestone correspondiente a la entrega.
+# Gestión de despliegue
 Para la gestión del despliegue, utilizamos Heroku.
 
 ## ¿Qué es Heroku?
@@ -160,12 +184,12 @@ Lo primero es crear la aplicación en la que desplegaremos nuestro sistema. Esto
 
 Con esto, previo inicio de sesión en Heroku, se nos creará una aplicación con el nombre que hayamos escogido, y se asociará automáticamente a nuestro repositorio.
 
-Paso 2. Procfile
+### Paso 2. Procfile
 
 Heroku necesita un Procfile para funcionar. En este archivo, se pueden definir muchas cosas, como el servidor web de la aplicación, cosas que ejecutar antes del despliegue de la misma... A continuación, vemos un ejemplo de Procfile:
 ![image](https://user-images.githubusercontent.com/43990163/72209732-cd832080-34b1-11ea-9a7b-ee0081890567.png)
 
-Paso 3. Desplegar Decide
+### Paso 3. Desplegar Decide
 
 Una vez hechos los pasos anteriores, desplegar en Heroku es tan fácil como ejecutar:
 
@@ -176,7 +200,7 @@ NOTA: Si quisieramos desplegar desde otra rama distinta de nuestro repositorio, 
 
 `git push heroku rama_distinta:master`
 
-Paso 4. Terminar configuración de Decide
+### Paso 4. Terminar configuración de Decide
 
 Una vez tengamos desplegado decide en Heroku, observaremos que no tenemos ninguna cuenta de administrador, por lo que no podremos loguearnos dentro del sistema. Para solucionar esto, es necesario crear una, y podemos hacer eso mismo desde la consola de comandos, accediendo a:
 
