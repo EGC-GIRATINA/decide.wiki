@@ -160,7 +160,7 @@ Para cada una de esos milestones, se preparará una versión del proyecto, corre
 ### Nombrado de los entregables
 Para nombrar los entregables, usamos el siguiente esquema:
 
-DD-MM_MX_Votacion_giratina
+DD-MM_vX_Votacion_giratina
 
 Donde:
 * DD representa el día de la entrega
