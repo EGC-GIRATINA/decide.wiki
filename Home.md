@@ -32,9 +32,14 @@ En todos los casos las issues creadas tendrán una label, en función del equipo
 
 ## Gestión del código fuente
 La gestión del código fuente se ha realizado mediante la plataforma de control de versiones Git, y para el desarrollo se ha empleado la metodología GitFlow.
+
 El repositorio es común para todos los módulos de trabajo de Giratina, por lo que es especialmente relevante establecer una jerarquía de ramas. Por debajo de `master` se encuentra una rama por módulo, que será empleada como nuestro `master`. Por debajo de ésta resulta especialmente relevante la rama `develop`, a partir de la cuál se crearán todas las ramas `feature-***`. 
+
 En develop se han subido directamente algunos cambios necesarios para todo el mundo, como sería el bypass (commmit https://github.com/EGC-GIRATINA/decide/commit/c71a6e83170c345b4a4751eaf2907f1f7d7bd830) que permitiría empezar a trabajar la visualización con unos datos estáticos.
-Como se ha mencionado antes, para cada funcionalidad del sistema de ha creado una rama con el patrón `feature-***`. En esta rama se realizaban los commits correspondientes para implementar la funcionalidad. A la hora de realizar un commit, se realizan cuando hay cambios significativos en el código (aunque la funcionalidad no esté acabada, que supongan cambios considerables). Un ejemplo de ésto es el commit https://github.com/EGC-GIRATINA/decide/commit/75c027e4e1f21a057d8967d301134169f24a336e. No obstante, en alguna ocasión ha sido necesario solventar algún problema que suponía pocas líneas de código. En estos casos, el commit se realizaba con un mensaje que comenzaba por 'Fix'. Un ejemplo de ésto es el commit https://github.com/EGC-GIRATINA/decide/commit/7550978fd3709edf686c4420c062ad4c2d56894b
+
+Como se ha mencionado antes, para cada funcionalidad del sistema de ha creado una rama con el patrón `feature-***`. En esta rama se realizaban los commits correspondientes para implementar la funcionalidad. A la hora de realizar un commit, se realizan cuando hay cambios significativos en el código (aunque la funcionalidad no esté acabada, que supongan cambios considerables). Un ejemplo de ésto es el commit https://github.com/EGC-GIRATINA/decide/commit/75c027e4e1f21a057d8967d301134169f24a336e. No obstante, en alguna ocasión ha sido necesario solventar algún problema que suponía pocas líneas de código. En estos casos, el commit se realizaba con un mensaje que comenzaba por 'Fix'. Un ejemplo de ésto es el commit https://github.com/EGC-GIRATINA/decide/commit/7550978fd3709edf686c4420c062ad4c2d56894b. Siempre que ha sido posible, se ha añadido el identificador de la issue a la que se refiere el commit en su título o en el cuerpo del mensaje. 
+
+Una vez terminada la funcionalidad, se debe fusionar dicha rama con develop. Para ello se han realizado merges y pull requests. Un ejemplo de ésto es la pull request https://github.com/EGC-GIRATINA/decide/pull/43. En otros casos, para evitar daños en el código de la rama `develop`, se ha realizado un merge de `develop` a la rama en cuestión y, una vez solventados los conflictos, otro merge automático de la rama a `develop`
 
 
 
