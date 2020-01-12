@@ -115,7 +115,7 @@ La integración estaba basada sobre todo en la proporción de ciertos datos de l
 
 * No hemos podido integrarnos con otros equipos ya que para visualización lo ideal sería integrarse con el equipo de postprocesado, pero en el grupo de Giratina, al no haber este equipo hemos intentado realizar esa parte entre el grupo. A su vez también hemos hecho parte que equivaldría al trabajo del grupo correspondiente a votación.
 ## Descripción del sistema
-Nuestro equipo se ha encargado de implementar todas las funcionalidades pertenecientes al módulo de visualización en la organización GIRATINA de decide, debido a que en nuestro equipo no había ningún grupo encargado del módulo de post-procesado hemos tenido que realizar algunas implementaciones referentes a este módulo también.
+Nuestro equipo se ha encargado de implementar todas las funcionalidades pertenecientes al módulo de visualización en la organización GIRATINA de decide, debido a que en nuestra organización no había ningún grupo encargado del módulo de post-procesado hemos tenido que realizar algunas implementaciones referentes a este módulo también.
 
 Los cambios implementados serían:
 * Creación de un canal en Telegram con envío automático de resultados.
