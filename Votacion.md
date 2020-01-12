@@ -22,8 +22,8 @@
 # 1. Indicadores del proyecto
 | Miembro del equipo | Horas| Commits| LoC | Test| Incremento|
 | :------- | :------: | :-----: | :-------: | :------: | :-----: 
-| [Recio Real, Manuel](https://github.com/ManuelRecio)    | X | X   | X | X | X |
-| [De la Cruz Charro, Juan Antonio](https://github.com/Juanant1998)   | X | X   | X | X | X |
+| [Recio Real, Manuel](https://github.com/ManuelRecio)    | X | X   | X| X | X |
+| [De la Cruz Charro, Juan Antonio](https://github.com/Juanant1998)   | 60 | 21   | 163 | 4 | Votaciones binarias |
 | [Minuesa Reyes, Jose Manuel](https://github.com/Minuke) | X | X   | X | X | X |
 
 
