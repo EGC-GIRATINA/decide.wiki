@@ -25,6 +25,27 @@ La integración estaba basada sobre todo en la proporción de ciertos datos de l
 ## Visión global del proceso de desarrollo
 
 ## Entorno de desarrollo
+Todos los miembros del equipo de trabajo han usado la misma configuración de entorno de desarrollo a grandes rasgos.
+A excepción de Álvaro Esteban, que empleó su sistema operativo Mac OS, el equipo usó Ubuntu. La mayoría de los integrantes empleó Ubuntu 18.04.3, aunque también encontramos versiones de Ubuntu Server 18.04.3 en algunos ordenadores. Ubuntu se instaló en cuatro de los seis integrantes sobre una máquina virtual (Oracle VM VirtualBox 5.2), mientras que el quinto lo instaló en una partición sobre su disco. Los sistemas operativos nativos son, por lo tanto, Mac OS y Windows 10.
+
+Todos los miembros del equipo han trabajado con entornos virtuales dadas las dificultades que presentó docker para su inicialización. Una vez inicializado el entorno virtual e instalados los requisitos del proyecto, solo queda el entorno de desarrollo.
+
+El editor de código elegido fue Visual Studio Code, y fue adoptado en su versión 1.41 por todos los integrantes. 
+
+Los pasos para instalar este entorno de desarrollo serían los siguientes (sobre sistema operativo nativo Windows 10):
+* Descargar e instalar Oracle VM VirtualBox desde el siguiente enlace: https://www.virtualbox.org/wiki/Downloads
+* Descargar la imagen de Ubuntu 18.04.3 desde el siguiente enlace: https://ubuntu.com/download/desktop
+* Arrancar Oracle VM VirtualBox y montar la imagen de Ubuntu desde Máquina > Agregar > Seleccionar archivo descargado
+* Arrancar la imagen de Ubuntu e inicializar el sistema operativo
+* Crear un entorno virtual con el comando `python3 –m venv <nombre>`
+* Seleccionar el entorno con el comando `source bin/activate`
+* Clonar el repositorio en una carpeta y, en ésta, instalar los requisitos con el comando `pip install –r requirements.txt`
+* Crear una base de datos postgres con `sudo su -postgres`, `psql –c "create user decide with password 'decide'"`, `psql –c "create database decide owner decide"`.
+* Migrar la base de datos con `./manage.py migrate`
+* Preparar la base de datos con `./manage.py createsuperuser`
+* Ejecutar los módulos con el comando `./manage.py runserver`
+
+
 
 ## Gestión de incidencias
 ### Gestión de incidencias internas
