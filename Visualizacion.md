@@ -71,7 +71,7 @@ _a. Acuerdo 2019-03-01: Redacción del acuerdo formal de integración._
 Se toma la de decisión de en qué parte integrarnos con el resto de los grupos. Se envía un documento por correo a los miembros de almacenamiento que es con quien tenemos la intención de integrarnos.
 Se adjunta un documento con toda la información y con la aceptación a nuestra propuesta. (Anexo 1)
 
-# Acta 2019-04
+# Acta 2020-04
 **1. Asistentes**
 * Tomás Cabello López  
 * Álvaro Esteban Castrillo
@@ -82,7 +82,7 @@ Se adjunta un documento con toda la información y con la aceptación a nuestra 
  
 **2.Acuerdos tomados**
 
-_a. Acuerdo 2019-04-01: Solución al rechazo de última hora a la integración del otro grupo._
+_a. Acuerdo 2020-04-01: Solución al rechazo de última hora a la integración del otro grupo._
 
 Tras cambiar de parecer el grupo con el que queríamos integrarnos y no proporcionarnos los datos que habíamos pactado se intentará asumir esa parte del proyecto entre los miembros del equipo. Se adjunta el documento en el que se ve el rechazo por parte del otro grupo. (Anexo 2)
 
