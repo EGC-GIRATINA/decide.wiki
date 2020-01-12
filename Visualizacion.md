@@ -117,6 +117,22 @@ La integración estaba basada sobre todo en la proporción de ciertos datos de l
 ## Descripción del sistema
 
 ## Visión global del proceso de desarrollo
+El proyecto comenzó con una reunión de todos los equipos, la cual serviría como punto de partida para conocernos y a su vez valorar las posibles integraciones teniendo en cuenta los módulos en los que se dividía este y ver como trabajaríamos todos dentro de Github. Creímos oportuno que lo mejor sería hacer un “fork” del repositorio y trabajar según la metodología Gitflow. 
+Se creó una rama protegida llamada Master2, la cual solo podría ser mergeada por un miembro de cada módulo, previamente decidido por cada equipo, y así esta sería el resultado final de la integración del grupo Giratina. En nuestro caso, el encargado de esta rama es Álvaro Esteban Castrillo
+Los módulos eran Almacenamiento, Censo, Visualización (el nuestro) y Votación. La lástima es que no son módulos muy compatibles de cara a la integración, pero se intentarían solucionar los posibles errores y problemas que pudieran surgir.
+Tras analizar las diferentes posibilidades de integración se consideró que una relación entre el módulo de almacenamiento y el de votación sería lo ideal para el nuestro ya que estos nos permitirían la posibilidad de el registro de una serie de datos que normalmente proporciona el módulo de postprocesado y habría que ajustarse a ello. 
+Tras llegar a un acuerdo con Almacenamiento para que ellos guardaran los datos que le solicitamos, ellos contactaron con votación para que preguntaran a los votantes dichos datos y ellos poder almacenarlos. Tras analizarlo ambos equipos desistieron de esa integración que ya se había acordado.
+Tras esto el equipo decidió dar un vuelco en la idea de trabajo ya que tendríamos que hacer nosotros mismos esa parte que nos era importante de cara al muestreo de gráficas, algo fundamental cuando se habla de la visualización del resultado de unas elecciones. Con esto, reasignamos las tareas de forma interna para que aquellas personas que tuvieran un mayor manejo de Django o/y Python pudieran hacer esas tareas que en principio parecerían más tediosas y difíciles de implementar.
+De forma interna dentro de Github, el equipo creó una rama llamada Visualización, la cuál sería considerada nuestra rama “master” la cual solo sería modificada por Álvaro Esteban Castrillo y sería utilizada solo para hacer el merge a la rama Master2. 
+Para cada tarea se creó una rama en la que trabajaría cada miembro del grupo o en algunos casos por pareja dentro de esta rama, ya que ellos tendrían la libertad de escoger la forma de trabajo en este aspecto. Tras realizar la comprobación de que lo implementado funciona correctamente y no tiene ningún error se avisaría al resto del grupo que se haría un commit y posteriormente un merge con la rama develop, ya que esta sería el penúltimo paso antes del merge final y serviría para solventar los pequeños conflictos que surgieran dentro de los merge.
+En el caso de que apareciera un error dentro de una implementación, el miembro correspondiente del grupo al que le apareciera debería crear una issue siguiendo la plantilla establecida en el documento **Gestión de incidencias internas** asignándosela a sí mismo y avisando al resto de compañeros de que la creación de esta para así en los futuros casos en lo que pudiera aparecer el mismo error los compañeros supieran como actuar y coger como referencia los pasos establecidos. Esto sería en el caso de que se supiera como solventar el error. En el otro caso, también se crearía una issue pero se avisaría cuanto antes al resto de compañeros para que entre todos se pudiera solventar ese error y así no se retrasase el trabajo colectivo.
+
+[Lista de votaciones](https://drive.google.com/file/d/1TPK5bcMMHqJ-FsMqcVrqE3PMlxlKN88s/view?usp=sharing)
+
+[Menú de inicio](https://drive.google.com/file/d/1XNstUUa7u3imChj6CI8SEaiKEU5LSQNH/view?usp=sharing)
+
+Se adjuntan dos links de dos del menú de inicio de la página y de una votación.
+
 
 ## Entorno de desarrollo
 Todos los miembros del equipo de trabajo han usado la misma configuración de entorno de desarrollo a grandes rasgos.
