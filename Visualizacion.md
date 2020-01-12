@@ -7,12 +7,12 @@
 * Milestone: M3
 
 ## Miembros del equipo
-* Cabello López,Tomás (Asistencia)
-* Esteban Castrillo,Álvaro (Asistencia)
-* León González,Anastasio Rafael (Asistencia)
-* Martín Gómez,Santiago (Intermedio)
-* Muñiz Peña,José Manuel (Organización)
-* Picón Mora,Antonio (Asistencia)
+* Cabello López, Tomás (Asistencia)
+* Esteban Castrillo, Álvaro (Asistencia)
+* León González, Anastasio Rafael (Asistencia)
+* Martín Gómez, Santiago (Intermedio)
+* Muñiz Peña, José Manuel (Organización)
+* Picón Mora, Antonio (Asistencia)
 
 ## Enlaces de interés
 * [Repositorio de código](https://github.com/EGC-GIRATINA/decide.git)
