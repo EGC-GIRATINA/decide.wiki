@@ -16,7 +16,7 @@
 
 ## Enlaces de interés
 * [Repositorio de código](https://github.com/EGC-GIRATINA/decide.git)
-* [Sistema desplegado]()
+* [Sistema desplegado](https://giratina-visualizacion.herokuapp.com/welcome/)
 * [Acta fundacional](https://drive.google.com/file/d/1b1SAN0x16AVMrveRFupLTP7H46QW5Zoc/view?usp=sharing)
 
 
