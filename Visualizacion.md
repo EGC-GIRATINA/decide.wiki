@@ -181,6 +181,28 @@ Algunos aspectos de la metodología GitFlow no se han implementado porque no pro
 
 ## Gestión de la construcción e integración continua
 
+Para la gestión de la construcción nos hemos basado en el gestor de paquetes y librerias de python pip y para python 3, pip3. De forma local, se pueden importar los paquetes usando el comando "pip3 install <nombre de la librería>". Pero de esta forma, la importación se realiza unicamente en el entorno del usuario. Para que los cambios se persistan en el repositorio y que cualquier compañero nuevo que llegue pueda construir de forma correcta el proyecto, se han de incluir las librerias en el ficheor "requirements.txt". Una vez instaladas las dependencias necesarias, y teniendo creado ya el entorno virtual para desplegar la aplicación en local, pasaríamos a configurar el entorno de django y arrancar la aplicación con el comando runserver de python.
+
+El fichero requirements.txt será el primero que se ha de ejecutar previo al despliegue de la aplicación. En el están contenidas todas las librerias necesarias que son utilizadas en las clases python. En nuestro caso, las librerias que hemos tenido que incluir en el fichero han sido: 
+* django-heroku
+* gunicorn
+* reportlab
+
+Las dos primeras son necesarias para la integración con Heroku y el despliegue continuo de la aplicación. Con ellas conseguimos que la aplicación se despliegue correctamente una vez que se realiza un push a la rama "Visualizacion". La última es necesaria para la implementación de la descarga de pdf con los resultados de las votaciones.
+
+Para la gestión de la integración continua hemos utilizado Travis CI enlazandolo con el repositorio de GitHub para que pase las pruebas de forma automática cada vez que se haga una subida de código al repositorio. Se ha configurado de tal forma que solo pase las pruebas cuando se realicen subidas a las ramas importantes como son master("Visualizacion" en nuestro caso) y la rama develop("develop"). Además, se ha incluido tbn la rama "master2" que es la rama común a todos los proyectos. De igual forma se ha puesto un correo al que notificar cuando el resultado de las pruebas haya sido exitoso. El proceso que sigue es el siguiente: 
+*  Configuración de integración con travis en el fichero .travis.yml.
+* Creación de un fichero "local_settings.travis.py" que almacene la configuración requerida por la aplicación en el entorno de Travis.
+* Se implementan las mejoras en la feature correspondiente.
+* Cuando el desarrollo está completado, se realiza una "Pull-request" a la rama develop.
+* Travis recibe el aviso de que se ha hecho una subida de código a la rama develop.
+* Ejecuta los pasos especificados en el fichero de configuración.
+* En caso exitoso, envía un correo electrónico al usuario especificado. 
+
+Además, se ha incluido la integración con el servidor de aplicaciones Heroku en la configuración de Travis CI. Con esta integración conseguimos que, además de pasar las pruebas, el proceso continúe y realice el despliegue de la aplicación en el servidor de producción. 
+
+Se ha creado una aplicación en Heroku llamada "giratina-visualizacion" la cual despliega el contenido del repositorio en la dirección "https://giratina-visualizacion.herokuapp.com/". Para la configuración de Heroku, como se ha comentado antes, se ha tenido que importar varias librerias. Además de las librerias, se ha de incluir un fichero "Procfile" con los comandos necesarios para lanzar la aplicación. Para que Travis sea capaz de desplegar la aplicación despues de pasar las pruebas, se tiene que configurar su integración en el fichero ".travis.yml". En dicho fichero se han incluido la app de Heroku que hemos creado y el Token generado para poder desplegarla. Además se ha incluido una restricción para que solo la rama de "Visualizacion"(la que en nuestro equipo hemos considerado como master) sea la que tras pasar las pruebas de forma exitosa realice el despliegue en el servidor de Heroku.
+
 ## Gestión de liberaciones, despliegue y entregas
 
 ### Gestión de liberaciones
