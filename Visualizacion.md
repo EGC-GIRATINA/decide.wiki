@@ -16,9 +16,9 @@
 
 ## Enlaces de interés
 * [Repositorio de código](https://github.com/EGC-GIRATINA/decide.git)
-* Sistema desplegado: 
+* [Sistema desplegado]()
 
-# Documentos a los que se hará referencia
+## Documentos a los que se hará referencia
 * [Acta fundacional](https://drive.google.com/file/d/1b1SAN0x16AVMrveRFupLTP7H46QW5Zoc/view?usp=sharing)
 * [Anexo 1](https://drive.google.com/file/d/1ydnNL7S9myFsGvEFaFAsU1JrjR4lKReW/view?usp=sharing)
 * [Anexo 2](https://drive.google.com/file/d/1XI45OVo0-lwvp3-_Dz90uy-vrp9l-Yt0/view?usp=sharing)
@@ -86,6 +86,8 @@ _a. Acuerdo 2020-04-01: Solución al rechazo de última hora a la integración d
 
 Tras cambiar de parecer el grupo con el que queríamos integrarnos y no proporcionarnos los datos que habíamos pactado se intentará asumir esa parte del proyecto entre los miembros del equipo. Se adjunta el documento en el que se ve el rechazo por parte del otro grupo. (Anexo 2)
 
+# Documentación del proyecto
+
 
 ## Resumen ejecutivo
 
@@ -95,7 +97,14 @@ La última parte del proyecto está realizada por Antonio Picón Mora y Santiago
 
 ### Indicadores del proyecto 
 
-
+| Miembros del Equipo | Horas  |Commits | LoC | Incremento
+| ------------- | ------------- | ------------- | ------------- | -------------  |
+| Cabello López, Tomás    | Contenido | Contenido | Contenido | Vista del resultado de las votaciones a través de la plataforma Telegram|
+| Esteban Castrillo, Álvaro    | Contenido | Contenido | Contenido | Vista del resultado de las votaciones a través de la plataforma Telegram |
+| León González, Anastasio Rafael     | Contenido | Contenido | Contenido | Descarga de resultados en PDF |
+| Martín Gómez, Santiago    | Contenido | Contenido | Contenido | Realización de gráficas|
+| Muñiz Peña, José Manuel     | Contenido  |Contenido | Contenido | Bootstrap y realización de la página de inicio |
+| Picón Mora, Antonio      | Contenido | Contenido | Contenido | Realización de gráficas |
 
 
 ### Integración con otros equipos
