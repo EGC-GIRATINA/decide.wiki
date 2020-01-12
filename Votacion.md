@@ -20,7 +20,7 @@
 10. Ejercicio de Propuesta de Cambio
 11. Conclusiones y Trabajo Futuro
 
-# 0. Indicadores del proyecto
+# 0. Diario del Equipo
 
 A continuación se muestran las reuniones del equipo para organizar y desarrollar el proyecto Decide:
 
@@ -34,11 +34,15 @@ Lectura de documentación y aclaración de conceptos del proyecto.
 Formas de gestionar la coordinación con otros equipos.
 
 
-**Reunión 3 - posterior M1:**
+**Reunión 2 - posterior M1:**
 ***
 
-Hicimos un nuevo reparto de tareas entre los miembros que quedaron del grupo inicial (empezamos como cinco miembros y acabamos con tres). Esto supuso una mayor carga para todos, tanto de documentación como de código. Intentamos repartir las tareas de manera que cada uno se encargase de un incremento del proyecto y su documentación relacionada para facilitar asi la elaboración de las tareas.
+Hicimos un nuevo reparto de tareas entre los miembros que quedaron del grupo inicial (empezamos como cinco miembros y acabamos con tres). Esto supuso una mayor carga para todos, tanto de documentación como de código. Intentamos repartir las tareas de manera que cada uno se encargase de un incremento del proyecto y su documentación relacionada para facilitar así la elaboración de las tareas.
 
+**Reunión 3 - posterior M2:**
+***
+
+Se habló de las dificultades que habíamos tenido a la hora de hacer nuestras tareas y posibles soluciones de estas para el avance del proyecto. También se habló con otros miembros de otros módulos para organizar la manera de integrarse de cara al M3.
 
 # 1. Indicadores del proyecto
 | Miembro del equipo | Horas| Commits| Issues | LoC | Test| Incremento|
