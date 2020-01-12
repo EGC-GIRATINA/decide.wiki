@@ -22,7 +22,7 @@
 
 ## Actas de reuniones
 
-# Acta 2019-01
+### Acta 2019-01
 **1. Asistentes**
 * Tomás Cabello López  
 * Álvaro Esteban Castrillo
@@ -37,7 +37,7 @@ _A. Acuerdo 2019-01-01: Redacción del acta fundacional._
 
 Entre todos los miembros del grupo se crea un acta fundacional, la cual servirá como norma interna del grupo para tratar las incidencias que puedan aparecer. Todos los integrantes del grupo firman dando su consentimiento y su total de acuerdo con el tema.
 
-# Acta 2019-02
+### Acta 2019-02
 **1. Asistentes**
 * Tomás Cabello López  
 * Álvaro Esteban Castrillo
@@ -52,7 +52,7 @@ _a. Encuentro con los otros miembros del resto del equipo._
 
 Quedamos con los otros miembros del equipo de cara a conocernos y plantearnos de forma informal posibles integraciones y cambios de cara al futuro.
 
-# Acta 2019-03
+### Acta 2019-03
 
 **1. Asistentes**
 * Tomás Cabello López  
@@ -68,7 +68,7 @@ _a. Acuerdo 2019-03-01: Redacción del acuerdo formal de integración._
 Se toma la de decisión de en qué parte integrarnos con el resto de los grupos. Se envía un documento por correo a los miembros de almacenamiento que es con quien tenemos la intención de integrarnos.
 Se adjunta un documento con toda la información y con la aceptación a nuestra propuesta. ([Anexo 1](https://drive.google.com/file/d/1ydnNL7S9myFsGvEFaFAsU1JrjR4lKReW/view?usp=sharing))
 
-# Acta 2020-04
+### Acta 2019-04
 **1. Asistentes**
 * Tomás Cabello López  
 * Álvaro Esteban Castrillo
