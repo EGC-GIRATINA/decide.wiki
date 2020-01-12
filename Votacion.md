@@ -20,20 +20,20 @@
 11. Conclusiones y Trabajo Futuro
 
 # 1. Indicadores del proyecto
-| Miembro del equipo | Horas| Commits| LoC | Test| Incremento|
-| :------- | :------: | :-----: | :-------: | :------: | :-----: 
-| [Recio Real, Manuel](https://github.com/ManuelRecio)    | X | X   | X| X | X |
-| [De la Cruz Charro, Juan Antonio](https://github.com/Juanant1998)   | 60 | 21   | 163 | 4 | Votaciones binarias |
-| [Minuesa Reyes, Jose Manuel](https://github.com/Minuke) | X | X   | X | X | X |
+| Miembro del equipo | Horas| Commits| Issues | LoC | Test| Incremento|
+| :------- | :------: | :-----: | :-------: | :------: | :-----: | :-----: 
+| [Recio Real, Manuel](https://github.com/ManuelRecio)    | X | X | X  | X| X | X |
+| [De la Cruz Charro, Juan Antonio](https://github.com/Juanant1998)   | 60 | 21   | 3 | ~120 | 4 | Votaciones binarias |
+| [Minuesa Reyes, Jose Manuel](https://github.com/Minuke) | X | X  |X | X | X | X |
 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
-- Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
-- LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
-- Test: solo contar los test realizados por el equipo nuevos
-- Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
-- Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
+- Commits: Commits realizados por los miembros del equipo
+- LoC (líneas de código): Lineas producidas por el equipo (se incluye el símbolo ~ para indicar una medición aproximada).
+- Test: Test realizados por el equipo.
+- Issues: Issues gestionadas dentro del proyecto y que han sido gestionadas por el equipo. Contamos una issue cuando un usuario ha trabajado de manera activa en la misma, independientemente de su creador.
+- Incremento: Principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
 # 2. Integración con otros equipos
 
