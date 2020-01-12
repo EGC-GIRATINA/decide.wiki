@@ -191,4 +191,5 @@ Para la elaboración del proyecto hemos necesitado primeramente desplegar el pro
 
 ### Política de nombrado e identificación de los entregables
 El proyecto Decide realizado por Wadobo posee la licencia “GNU Affero General Public License v3.0”. Al ser nuestro proyecto heredado por un fork de Decide, asumimos la misma licencia software. La GPLv3 es copyflex, una práctica legal que consiste en el ejercicio del copyright con el objetivo de propiciar el libre uso y distribución de una obra, exigiendo que los concesionarios preserven las mismas libertades al distribuir sus copias y derivados, por lo tanto, no tendríamos ningún problema al adaptarla a nuestro proyecto. Además la Free Sofware Foundation(FSF) recomienda el uso de esta licencia. 
+
 La documentación del entregable completo se realizará en la wiki de nuestro repositorio de Github Giratina en el apartado del módulo Visualización. Por otro lado, la entrega del código del proyecto final quedará listo por un lado, en la rama Visualización de nuestro proyecto como el conjunto del módulo “Visualización”, y por otro lado en la rama master estará integrado con el resto de módulos/subsistemas.
