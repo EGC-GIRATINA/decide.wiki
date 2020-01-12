@@ -1,6 +1,6 @@
 # Giratina 16 - Visualización
 
-* Grupo:2
+* Grupo: 2
 * ID de opera: 156
 * Curso escolar: 2019/2020
 * Asignatura: Evolución y gestión de la configuración
@@ -15,13 +15,73 @@
 * Picón Mora,Antonio (Asistencia)
 
 ## Enlaces de interés
-* Repositorio de código:[]
+* [Repositorio de código](https://github.com/EGC-GIRATINA/decide)
 * Sistema desplegado: 
 
 # Documentos a los que se hará referencia
 * [Acta fundacional](https://drive.google.com/file/d/1b1SAN0x16AVMrveRFupLTP7H46QW5Zoc/view?usp=sharing)
 * [Anexo 1](https://drive.google.com/file/d/1ydnNL7S9myFsGvEFaFAsU1JrjR4lKReW/view?usp=sharing)
 * [Anexo 2](https://drive.google.com/file/d/1XI45OVo0-lwvp3-_Dz90uy-vrp9l-Yt0/view?usp=sharing)
+
+## Actas de reuniones
+
+# Acta 2019-01
+**1. Asistentes**
+* Tomás Cabello López  
+* Álvaro Esteban Castrillo
+* Anastasio Rafael León González
+* Santiago Martín Gómez 
+* José Manuel Muñiz Peña 
+* Antonio Picón Mora.
+
+**2. Acuerdos tomados**
+
+a. Acuerdo 2019-01-01: Redacción del acta fundacional.
+Entre todos los miembros del grupo se crea un acta fundacional, la cual servirá como norma interna del grupo para tratar las incidencias que puedan aparecer. Todos los integrantes del grupo firman dando su consentimiento y su total de acuerdo con el tema.
+
+# Acta 2019-02
+**1. Asistentes**
+* Tomás Cabello López  
+* Álvaro Esteban Castrillo
+* Anastasio Rafael León González
+* Santiago Martín Gómez 
+* José Manuel Muñiz Peña 
+* Antonio Picón Mora.
+
+**2.Acuerdos tomados**
+
+a.Encuentro con los otros miembros del resto del equipo.
+Quedamos con los otros miembros del equipo de cara a conocernos y plantearnos de forma informal posibles integraciones y cambios de cara al futuro.
+
+# Acta 2019-03
+
+**1. Asistentes**
+* Tomás Cabello López  
+* Álvaro Esteban Castrillo
+* Santiago Martín Gómez 
+* José Manuel Muñiz Peña 
+* Antonio Picón Mora.
+ 
+**2.Acuerdos tomados**
+
+a.Acuerdo 2019-03-01: Redacción del acuerdo formal de integración.
+Se toma la de decisión de en qué parte integrarnos con el resto de los grupos. Se envía un documento por correo a los miembros de almacenamiento que es con quien tenemos la intención de integrarnos.
+Se adjunta un documento con toda la información y con la aceptación a nuestra propuesta. (Anexo 1)
+
+# Acta 2019-04
+**1. Asistentes**
+* Tomás Cabello López  
+* Álvaro Esteban Castrillo
+* Anastasio Rafael León González
+* Santiago Martín Gómez 
+* José Manuel Muñiz Peña 
+* Antonio Picón Mora.
+ 
+**2.Acuerdos tomados**
+
+a.Acuerdo 2019-04-01: Solución al rechazo de última hora a la integración del otro grupo.
+Tras cambiar de parecer el grupo con el que queríamos integrarnos y no proporcionarnos los datos que habíamos pactado se intentará asumir esa parte del proyecto entre los miembros del equipo. Se adjunta el documento en el que se ve el rechazo por parte del otro grupo. (Anexo 2)
+
 
 ## Resumen ejecutivo
 
