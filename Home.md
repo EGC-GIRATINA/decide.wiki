@@ -2,6 +2,31 @@
 
 ## Resumen ejecutivo
 
+El trabajo realizado se divide en 3 partes, la actualización de la página de inicio en el que se le añadirán botones para poder acceder a las diferentes votaciones, un botón que incluye una lista de todas las votaciones. Para ello se ha usado la tecnología Bootstrap. De esta primera parte se ha encargado, José Manuel Muñiz Peña. 
+Una de las otras partes del proyecto que las personas tengan la posibilidad de saber los resultados de las votaciones a partir de la plataforma Telegram, una red social principalmente para chatear. Esta parte está realizada por Álvaro Esteban Castrillo y Tomás Cabello López. Se ha utilizado un api llamada telegraph para la generación de un mensaje que contenga los resultados de la encuesta y se puedan pasar por Telegram
+La última parte del proyecto está realizada por Antonio Picón Mora y Santiago Martín Gómez. Esta está basada en el muestreo de gráficas en función de los resultados de las votaciones realizadas. Para realizar esta parte del proyecto se han usado las tecnologías de Ajax, Chart.js, Javascript y jQuery. Para la realización de esta parte lo que se ha hecho es tocar el modelo de usuario y sacar los datos nuevos y otros que ya estaban en la vista para que Antonio Picón y Santiago Martín puedan usarlos, como porcentaje del censo que ha participado, número de votos en cada opción, edad, región, estudios y profesión relacionados con el número de votantes que hay de cada uno.
+
+### Indicadores del proyecto 
+
+Miembro del equipo | Horas | Commits | LoC | Incremento
+-- | --
+Cabello López, Tomás | | | | Vista del resultado de las votaciones a través de la plataforma Telegram
+Esteban Castrillo, Álvaro | | | | Vista del resultado de las votaciones a través de la plataforma Telegram
+León González, Anastasio Rafael | | | | Descarga de resultados en PDF
+Martín Gómez, Santiago | | | | Realización de gráficas
+Muñiz Peña, José Manuel | | | | Bootstrap y realización de la página de inicio
+Picón Mora, Antonio | | | | Realización de gráficas
+
+
+### Integración con otros equipos
+
+* Decide-giratina-almacenamiento: La integración con este equipo no se pudo dar al final debido a que a última hora decidieron que los datos que nos iban a proporcionar al final no lo han hecho y hemos tenido que encargarnos nosotros de esa parte.
+La integración estaba basada sobre todo en la proporción de ciertos datos de los votantes, por su parte, como el sexo, la edad, o la ciudad-región o la hora de votación para que con estos datos poder hacer gráficas clasificatorias en las que se podría clasificar a los votantes y así poder saber que vota de promedio la gente en función de esos datos. El dato de la hora nos serviría también para saber el número de votantes hasta esa punta y así tener idea del % de votantes que han acudido a las “urnas virtuales”.
+
+* En los anexos 1 se muestra el documento en el que se habla del acuerdo que se había realizado con el otro grupo y en el anexo 2 se indica el cambio de decisión del otro grupo respecto a la integración y los motivos por lo que lo hacen.
+
+
+* No hemos podido integrarnos con otros equipos ya que para visualización lo ideal sería integrarse con el equipo de postprocesado, pero en el grupo de Giratina, al no haber este equipo hemos intentado realizar esa parte entre el grupo. A su vez también hemos hecho parte que equivaldría al trabajo del grupo correspondiente a votación.
 ## Descripción del sistema
 
 ## Visión global del proceso de desarrollo
