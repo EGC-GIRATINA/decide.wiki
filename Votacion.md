@@ -7,6 +7,7 @@
 
 ## Secciones
 
+0. Diario del Equipo
 1. Indicadores del Proyecto
 2. Integración con Otros Equipos
 3. Descripción del Sistema
@@ -18,6 +19,26 @@
 9. Gestión de Liberaciones, Despliegue y Entregas
 10. Ejercicio de Propuesta de Cambio
 11. Conclusiones y Trabajo Futuro
+
+# 0. Indicadores del proyecto
+
+A continuación se muestran las reuniones del equipo para organizar y desarrollar el proyecto Decide:
+
+**Reunión 1 - anterior al M1:**
+***
+
+En la reunión se llevaron a cabo los siguientes puntos:
+
+Organización y división las tareas del proyecto de manera equitativa. 
+Lectura de documentación y aclaración de conceptos del proyecto.
+Formas de gestionar la coordinación con otros equipos.
+
+
+**Reunión 3 - posterior M1:**
+***
+
+Hicimos un nuevo reparto de tareas entre los miembros que quedaron del grupo inicial (empezamos como cinco miembros y acabamos con tres). Esto supuso una mayor carga para todos, tanto de documentación como de código. Intentamos repartir las tareas de manera que cada uno se encargase de un incremento del proyecto y su documentación relacionada para facilitar asi la elaboración de las tareas.
+
 
 # 1. Indicadores del proyecto
 | Miembro del equipo | Horas| Commits| Issues | LoC | Test| Incremento|
