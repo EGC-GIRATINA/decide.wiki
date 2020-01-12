@@ -1,5 +1,27 @@
 # Giratina 16 - Visualización
 
+* Grupo:2
+* ID de opera: 156
+* Curso escolar: 2019/2020
+* Asignatura: Evolución y gestión de la configuración
+* Milestone: M3
+
+## Miembros del equipo
+Cabello López,Tomás (Asistencia)
+Esteban Castrillo,Álvaro (Asistencia)
+León González,Anastasio Rafael (Asistencia)
+Martín Gómez,Santiago (Intermedio)
+Muñiz Peña,José Manuel (Organización)
+Picón Mora,Antonio (Asistencia)
+
+## Enlaces de interés
+* Repositorio de código:[]
+* Sistema desplegado: 
+# Documentos a los que se hará referencia
+* Acta fundacional : [https://drive.google.com/file/d/1b1SAN0x16AVMrveRFupLTP7H46QW5Zoc/view?usp=sharing]
+* Anexo 1: [https://drive.google.com/file/d/1ydnNL7S9myFsGvEFaFAsU1JrjR4lKReW/view?usp=sharing]
+* Anexo 2: [https://drive.google.com/file/d/1XI45OVo0-lwvp3-_Dz90uy-vrp9l-Yt0/view?usp=sharing]
+
 ## Resumen ejecutivo
 
 El trabajo realizado se divide en 3 partes, la actualización de la página de inicio en el que se le añadirán botones para poder acceder a las diferentes votaciones, un botón que incluye una lista de todas las votaciones. Para ello se ha usado la tecnología Bootstrap. De esta primera parte se ha encargado, José Manuel Muñiz Peña. 
