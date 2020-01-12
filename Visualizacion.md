@@ -115,6 +115,34 @@ La integración estaba basada sobre todo en la proporción de ciertos datos de l
 
 * No hemos podido integrarnos con otros equipos ya que para visualización lo ideal sería integrarse con el equipo de postprocesado, pero en el grupo de Giratina, al no haber este equipo hemos intentado realizar esa parte entre el grupo. A su vez también hemos hecho parte que equivaldría al trabajo del grupo correspondiente a votación.
 ## Descripción del sistema
+Nuestro equipo se ha encargado de implementar todas las funcionalidades pertenecientes al módulo de visualización en la organización GIRATINA de decide, debido a que en nuestro equipo no había ningún grupo encargado del módulo de post-procesado hemos tenido que realizar algunas implementaciones referentes a este módulo también.
+
+Los cambios implementados serían:
+* Creación de un canal en Telegram con envío automático de resultados.
+* Habilitar la posibilidad de descargar los resultados de una votación en PDF.
+* Implementación de gráficas que reflejan datos acerca de las votaciones como:
+  * El número de participantes por edad.
+  * El número de votos por región.
+  * El porcentaje de votos por opción de la votación.
+El número de votos por sexo del votante.
+* Acceso a las votaciones a través de una página de bienvenida, pudiendo seleccionar de una lista de votaciones que han acabado la que quieres ver e implementando un estilo uniforme con Bootstrap en todas estas páginas.
+* Botones para compartir los resultados de las votaciones en distintas redes sociales (como Telegram, Whatsapp y Facebook). En el caso de Telegram supuso consumir una API llamada Telegra.ph, para convertir el mensaje en un post de esa página y compartir dicho post, así permite compartir los datos de la encuesta que estés viendo en este momento. 
+* Ahora al entrar en los resultados de una votación puedas saber que porcentaje del censo ha participado en ella.
+
+Tuvimos un comienzo bastante lento ya que apenas conocíamos nada acerca de Python, Django o alguna solución para implementar las funcionalidades que se nos pedían, lo primero que hicimos fue implementar algunas páginas como la de bienvenida o la lista de votaciones y empezar a darle estilo con Bootstrap. 
+
+Después vimos que teníamos que modificar el modelo de los usuarios, para poder tener en cuenta más datos de estos a la hora de hacer las gráficas, añadimos los atributos de edad, sexo, región, estudios y profesión; aunque al final solo acabamos usando edad, sexo y región a la hora de hacer las gráficas.
+
+Para implementar las gráficas usamos chartjs, hicimos gráficas dinámicas que al pulsar un botón señalando cual de ellas quieres imprimen el gráfico correspondiente en pantalla. También mostramos en la página de los resultados de una votación cual es el porcentaje del censo que ha participado porque nos parecía un dato relevante a la hora de analizar una votación.
+
+Después implementamos los botones que permiten compartir el resultado de las gráficas en redes sociales, con la particularidad de que el de Telegram necesita consumir una API, Telegra.ph, la cuál crea un post con los datos que le das y al compartirlo en Telegram este lo reconoce como un mensaje enriquecido y lo representa con un título que sería el título de la votación que estás compartiendo, una descripción con los resultados, y un link para poder acceder a la página donde están las gráficas. 
+
+También creamos un canal de Telegram y un bot que se encargara de automáticamente compartir los resultados de las votaciones cuando estas terminan en ese canal. Lo cual nos llevo a tener que usar la API de Telegram.
+Por último, habilitamos la descarga de los resultados de una votación en PDF por medio de la implementación de un método que usa la librería reportlab de Pyhton, creando un objeto PDF al que se le van añadiendo atributos como textos o imágenes posicionándolos en el eje de la X y de la Y dentro del PDF, cuando tienes el documento completo puedes visualizarlo y descargarlo.
+
+Nos gustaría destacar que se ha integrado decide con Travis y Heroku, teniendo por lo tanto una herramienta de integración continua que se comunica con la herramienta de despliegue para ir desplegando cada vez que se actualizaban la rama master o develop de nuestro grupo de trabajo.
+
+Por último, nuestro grupo ha realizado la integración del trabajo de todos los equipos que pertenecían a la organización GIRATINA, resultando una implementación completa del trabajo de todos los grupos de esta integración.
 
 ## Visión global del proceso de desarrollo
 El proyecto comenzó con una reunión de todos los equipos, la cual serviría como punto de partida para conocernos y a su vez valorar las posibles integraciones teniendo en cuenta los módulos en los que se dividía este y ver como trabajaríamos todos dentro de Github. Creímos oportuno que lo mejor sería hacer un “fork” del repositorio y trabajar según la metodología Gitflow. 
