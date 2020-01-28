@@ -143,7 +143,7 @@ Se establecen unas fechas límites para terminar las funcionalidades, los merges
 
 Siguiendo el diagrama de módulos de la aplicación, vimos que dependemos directamente de cabina y votación, en nuestra organización solo disponíamos de uno de estos módulos.
 
-![diagrama](https://drive.google.com/open?id=1EZBdEXdgDUUokBgHTMptoUj3XUwZqvUW)
+![](![diagrama](https://drive.google.com/open?id=1EZBdEXdgDUUokBgHTMptoUj3XUwZqvUW))
 
 Por lo tanto, intentamos acordar con Votación la llegada de estos nuevos atributos a través del voto. Para ello se les envió el siguiente documento, Anexo2, que seguía el modelo acordado anteriormente. La respuesta fue un poco tardía y se rechazó nuestra propuesta: Anexo2. Comunicado el estado de nuestra propuesta al todo el equipo, debatimos entre los miembros el cancelar la integración con el resto de los módulos.
 
