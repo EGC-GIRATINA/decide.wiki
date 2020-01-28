@@ -9,11 +9,11 @@
 
 ## Miembros del equipo
 
-* Ángel González Pérez
-* David Morales Llucia
-* Roger Queralt Prunera
-* Luis Rodríguez Vidosa
-* David Sánchez Benaiges
+* Ángel González Pérez (9)
+* David Morales Llucia (7)
+* Roger Queralt Prunera (10)
+* Luis Rodríguez Vidosa (3)
+* David Sánchez Benaiges (10)
 * Gonzalo Trabado García (abandonó en diciembre)
 
 ## Enlaces de interés
@@ -135,7 +135,21 @@ Se establecen unas fechas límites para terminar las funcionalidades, los merges
 
 ### Indicadores del proyecto
 
+
+
 ### Integración con otros equipos
+
+* Decide-Giratina-Visualización: En una de las reuniones organizadas en las horas de teoría de la asignatura, llegamos a un acuerdo con su equipo, ya que nos pidieron que necesitaban la recepción de más atributos sobre los votos para realizar una posterior visualización de estos. Como el sexo, la edad, la dirección IP, la ciudad y la hora en que se realiza el voto. Una vez apalabrado se creó una plantilla para formalizar el acuerdo, la cual se aceptó por el resto de los módulos a través del grupo de “Telegram”, y como se ve fue aceptado por las partes implicadas. Como se puede ver en Anexo.
+
+Siguiendo el diagrama de módulos de la aplicación, vimos que dependemos directamente de cabina y votación, en nuestra organización solo disponíamos de uno de estos módulos.
+
+![https://drive.google.com/open?id=1EZBdEXdgDUUokBgHTMptoUj3XUwZqvUW](diagrama)
+
+Por lo tanto, intentamos acordar con Votación la llegada de estos nuevos atributos a través del voto. Para ello se les envió el siguiente documento, Anexo2, que seguía el modelo acordado anteriormente. La respuesta fue un poco tardía y se rechazó nuestra propuesta: Anexo2. Comunicado el estado de nuestra propuesta al todo el equipo, debatimos entre los miembros el cancelar la integración con el resto de los módulos.
+
+Una vez tomada la decisión de manera unánime, se comunicó a uno de los miembros de Visualización que la propuesta fue rechazada y que la mejor solución sería cancelar la integración entre el resto de los equipos.
+
+La intención inicial de la organización era llegar a una integración entre todos los módulos, sin embargo, no ha sido posible.
 
 ## Descripción del sistema
 
