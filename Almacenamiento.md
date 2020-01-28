@@ -18,7 +18,7 @@
 
 ## Enlaces de interés
 
-* [Repositorio de codigo](https://github.com/EGC-GIRATINA/decide/wiki/Almacenamiento#diario-del-equipo)
+* [Repositorio de codigo](https://github.com/EGC-GIRATINA/decide/tree/almacenamiento)
 * [Sistema desplegado](https://decide-giratina-almacenamiento.herokuapp.com)
 * [Diario de equipo](https://github.com/EGC-GIRATINA/decide/wiki/Almacenamiento#diario-del-equipo)
 
@@ -319,6 +319,204 @@ Cabe destacar que las guías diseñadas para estos commits fueron acordadas entr
 El haber seguido estas pautas en la realización de los commits ha permitido homogeneizar la subida de contenido al proyecto por parte de nuestro equipo, además de facilitarla (al hacerlo de esta forma de manera reiterada, ya con un nº avanzado de commits, se iba ganando soltura con los comandos y la metodología a aplicar). Además, ha hecho que se suba contenido de forma periódica a la plataforma, por lo que, ante un evento de corte de luz o pérdida de datos, no se hubieran producido grandes pérdidas, que es otra de las razones por la que optamos por establecer un orden a la hora de hacer los commits, además de hacer hincapié en realizarlos frecuentemente.
 
 ## Gestión de la contrucción e integración continua
+
+Para desarrollar nuestro trabajo, cada uno de nosotros ha utilizado el entorno Visual Studio dentro de Linux Ubuntu. Debido a que algunos de nosotros ya estaban familiarizados con la herramienta, ha sido esta la opción escogida entre todas las ofertadas. Esta ha sido la utilidad empleada para editar todo el código fuente de la plataforma que hemos ido desarrollando.
+
+Además de la edición del código, para gestionar las builds de nuestro proyecto, hemos recurrido al terminar de Linux, en concreto a las instrucciones pip3 o pip (dependiendo de la versión de Python que se use). Instalar módulos con el comando pip3 es muy sencillo, siendo simplemente necesario escribir “pip3 install” seguido del nombre del paquete que se desea instalar.
+
+Ejecutando la sentencia en la consola de comandos en nuestros equipos, instala los paquetes de manera local en nuestro sistema. Para poder reflejar la instalación de estos paquetes en el entorno productivo (en el entorno de despliegue), es necesario especificar en el fichero “requirements.txt” los paquetes que se desean instalar, junto a su versión. Los paquetes necesarios para el desarrollo de nuestro proyecto han sido incluidos al final de dicho fichero. En concreto, los paquetes empleados son los siguientes (se van a incluir los paquetes que se han instalado junto una descripción del porqué se ha incluido):
+* django-dbbackup: paquete utilizado para gestionar las copias de seguridad de bases de datos. Gracias a este paquete, somos capaces de realizar una copia de seguridad completa de una base de datos (o parcial, si así lo preferimos). Además, permite también restaurar una copia de seguridad previamente realizada con la propia herramienta, así que gracias a este paquete tenemos solventada la tarea de realizar copias de seguridad en la plataforma.
+
+* django_cron y django-crontab: dos paquetes que añaden la funcionalidad de poder programar tareas dentro de Django. Se puede especificar el tiempo entre ejecuciones o si se desea ejecutar a ciertas horas todos o algunos días. Este paquete, junto al anterior, han hecho posible las copias de seguridad automáticas.
+
+* django-heroku y gunicorn: este paquete es necesario para poder desplegar la aplicación en Heroku, cuando ya se finalicen con los desarrollos. Incorpora todas las funciones y utilidades para poder asignar un nombre e ID a nuestra app y subirla al servidor de Heroku, y allí ya ejecutarla para hacerla accesible a todo el mundo.
+
+* djongo: este paquete hace posible la integración de Django con la base de datos no relacional de MongoDB.
+
+Estos son todos los paquetes instalados requeridos para el funcionamiento de nuestra plataforma.
+No hemos necesitado instalar más paquetes, ya que muchas de las funciones vienen incluidas dentro del propio Django (como las utilidades de “os”).
+
+Además de los paquetes, hace falta incluir la versión del mismo que se ha utilizado para los desarrollos, ya que, de especificar el paquete sin su versión, en futuras actualizaciones es posible que el comportamiento de la utilidad deje de ser el mismo. Es por eso que en todas las importaciones que hemos hecho, incluimos las versiones. (añadiéndolas a la derecha del paquete de la siguiente manera: django-dbbackup==X.X.X, donde las X representan la versión que se desea utilizar.
+
+Hemos realizado los desarrollos en un entorno virtual, para aislar las instalaciones de nuestro propio sistema y así tener todos los procesos, paquetes y desarrollos bajo control. Al principio quisimos optar por realizar el desarrollo en contenedores de Docker, pero debido a la dificultad añadida que suponía, además de que consumía más tiempo (por entender el uso de la tecnología y aplicar los conocimientos), dejamos para el despliegue final el utilizar Docker (tener la aplicación ya finalizada en Docker como prueba de su funcionamiento).
+
+En lo referente a la integración continua, para la realización de los tests, primero utilizamos los tests integrados en Django para comprobar que los módulos funcionan correctamente, además de la funcionalidad base de la aplicación. Para la ejecución de los tests, lanzamos el siguiente comando en la consola Linux, en la carpeta de nuestro proyecto:
+
+`python3 manage.py test`
+
+Con este comando, se ejecutan todos los tests de la aplicación. Para ejecutar exclusivamente los tests de nuestro módulo (almacenamiento), basta con hacer añadir al comando el módulo sobre el que estamos trabajando:
+
+`python3 manage.py test store`
+
+Además de los tests que trae por defecto, añadimos uno que comprueba que la creación de la copia de seguridad de la base de datos es exitosa (es decir, que cuando se ejecuta el comando que deposita el fichero con todo el contenido de la base de datos, efectivamente, éste se crea).
+
+A la hora de comprobar la calidad del código y también de realizar los testeos en despliegue, hemos utilizado Codacy para la primera labor, y Travis CI para la segunda.
+
+Vinculando nuestro repositorio a Codacy, nos permite generar informes con la calidad de nuestro código redactado y el ya existente en la aplicación. Gracias a esta herramienta, podemos reforzar aquellas áreas de nuestros desarrollos que tienen margen de mejora, ya que nos muestran líneas de código con errores comunes (contraseñas fácilmente averiguadas, malas praxis y consejos para simplificación de código, entre otros).
+
+Gracias a esta herramienta hemos editado líneas de nuestro módulo para reforzar y optimizar su funcionamiento y comprensión. Cuando hacemos un commit, la herramienta se encarga de evaluar los cambios y de actualizar su base de datos para evaluar de nuevo la plataforma. Así, podemos comprobar en tiempo real la mejora que ha supuesto el nuevo commit en materia de calidad de código.
+
+Para que las personas designadas puedan acceder a Codacy, generamos un Project API para este propósito (token que ha permanecido privado tras haberlo generado el propietario, en este caso Ángel, para evitar que personas no deseadas accedan o alteren el repositorio y su contenido).
+
+Para Travis CI (testeos de la aplicación), previamente hemos de modificar algunos archivos de nuestro proyecto para poder realizar los testeos una vez desplegado. Estos archivos son los siguientes:
+
+* travis.yml: aquí modificamos la configuración empleada en la integración con la plataforma.
+
+*local_settings.py: aquí especificamos la configuración que empleará Travis en su entorno. Es un archivo que hemos de crear nosotros (ya que no existía en el proyecto base).
+
+Cuando queramos que Travis analice el código que hemos subido, hemos de hacer un pull request a una rama específica: la rama “almacenamiento”. Cuando se haga esta acción, entonces Travis ejecuta los comandos y las acciones especificadas en los ficheros. Si son exitosos, envía una notificación a lo(s) usuario(s) designado(s) para que conozcan en todo momento el resultado de las pruebas y de la ejecución de la herramienta.
+
+Por último, el entorno utilizado para el despliegue en producción ha sido Heroku. Hemos creado una actividad nueva en Heroku donde poder almacenar nuestra aplicación, especificando una URL. La actividad la creamos en el propio portal de Heroku, y hacemos un push de nuestra app desde la consola de Linux (previamente hemos de instalar el cliente de Heroku en Linux, para poder habilitar una serie de comandos que nos permitirán desplegar en el entorno de esta plataforma).
+
+Las instrucciones que le indican a Heroku cómo y dónde desplegar la aplicación se encuentran en un archivo Procfile.
+
+Además, en Travis también hemos de indicar (en los ficheros de configuración que mencionamos anteriormente) la app de Heroku donde ha de desplegar la aplicación cuando finalicen las pruebas exitosamente, además de un token especial para poder hacerlo.
+
+Como podemos comprobar, podemos configurar el entorno de tal forma que sólo cuando las validaciones y comprobaciones de Travis sean correctas, la aplicación se despliegue en Heroku. Esto es una clara ventaja, ya que sólo se desplegará la aplicación cuando no contengan los errores que contemple Travis.
+
+Todo este proceso es prácticamente automático: la aplicación sólo aparecerá en producción cuando esté completa. Es una de las ventajas de realizar la integración continua de esta manera.
+
+A continuación, mostraremos un esquema y un resumen de las fases por la que pasa nuestra aplicación antes de pasar a productivo:
+
+* Primero, con Codacy, elaboramos unos informes con los errores y la calidad general de nuestro código, para entender y comprender mejor qué áreas de nuestra aplicación han de mejorarse, y porqué.
+
+* A continuación, con Travis probamos diferentes casos de uso (de manera similar a las pruebas que nosotros ejecutamos de manera local en nuestro sistema) de la propia aplicación. Con esto, comprobamos que, efectivamente, la aplicación ejecuta las acciones que debe ejecutar, correctamente.
+
+* Por último, si y sólo si las pruebas ejecutadas con Travis finalizan correctamente, la aplicación se “pushea” al entorno de Heroku, y allí ya queda accesible a todo el mundo a través de la URL que nosotros hemos establecido, la cual es la siguiente: https://giratina-almacenamiento.herokuapp.com/
+
+Nota: como la cuenta a la que se ha subido la plataforma es gratuita, el ancho de banda es limitado, por lo que se pueden apreciar ralentizaciones y una respuesta muy lenta de las acciones. En general, la experiencia de usuario es mala con este tipo de cuenta, y hay algunas áreas de la plataforma que directamente no se pueden utilizar.
+
+**Gestión de liberaciones y licencia de software**
+
+Como se explicó anteriormente, el código que se ha ido desarrollando a lo largo del ciclo de vida del proyecto se ha ido publicando en distintas ramas, cada una con una finalidad distinta (inclusión de mejoras, en esencia). En total, el módulo de almacenamiento tiene una subrama de “master”, la cual es “almacenamiento”, que a su vez consta de las siguientes subramas:
+
+* almacenamiento_backup
+* almacenamiento_bd
+* almacenamiento_bkp
+* almacenamiento_mongo_luis
+* almacenamiento_panel_roger
+* almacenamiento_panel
+* almacenamiento_travis
+
+Cada rama posee sus propias modificaciones con respecto a la rama principal. No todas harán merge con la principal (almacenamiento), sólo las que se consideren con funcionalidad plena o con modificaciones satisfactoria reflejarán los cambios con la principal.
+
+Para que una rama pueda hacer merge con la principal, el contenido de esta ha de considerarse apto para pasar a producción, por lo que el código que contiene no puede tener errores, de ningún tipo, que impidan su ejecución. Además, cabe destacar que no se modificarán otros módulos bajo ningún concepto, sólo el de almacenamiento.
+
+A la hora de hacer merges, se revisarán todos los conflictos, y se solucionarán respetando en todo momento el código de las otras personas. Esto es: sólo se modificará el código de la persona que está haciendo el commit, y antes de tocar el código de otra persona, se le comunicará mediante las vías pertinentes (vía telefónica o a través de algún servicio de mensajería instantánea), justificando su acción.
+
+Una vez se haga un merge con la rama principal, se testeará el funcionamiento de la aplicación y se comprobará que se ejecuta con el comportamiento esperado (accediendo a las distintas opciones de nuestro módulo).
+
+Cuando todos los miembros del equipo hayan logrado hacer merge y se hayan resuelto todos los conflictos, nuestro compañero Ángel hará el último merge con la rama MASTER de Giratina, para así aplicar los cambios en el entorno de producción junto al resto de grupos, para así conglomerar todas las nuevas funcionalidades junto a las del resto de equipos.
+
+Aplicaremos la misma política de merges internos con la rama principal: respetaremos siempre el código existente en la aplicación, modificando únicamente el nuestro, sólo modificando el de la otra parte si es estrictamente necesario (notificando a la otra parte y justificándolo).
+
+Una vez realizado el merge con la rama principal, se comprobará el funcionamiento GLOBAL de la aplicación, no sólo de nuestro módulo, ya que se alterará código modificado por otras personas y nuestras modificaciones podrían entrar en conflicto con código ajeno.
+
+La aplicación EGC-Giratina/decide es un fork de la aplicación EGCETSII/decide, que a su vez lo es de la aplicación principal wadobo/decide, por lo que los derechos originales de la aplicación pertenecen a Wadobo. Además, Wadobo ha sido otorgado con una licencia exclusiva por la GNU Affero General Public License 3.0 para poder usar decide para uso comercial, poder distribuir el software, modificarlo, patentar su uso y darle uso privado, con limitaciones en su responsabilidad y garantía otorgadas. Se puede acceder a la siguiente URL para obtener más información acerca de la licencia otorgada, así como lo anteriormente mencionado:
+
+https://github.com/wadobo/decide/blob/master/LICENSE
+
+Nosotros, al tener un fork de este proyecto, se nos concede esta misma licencia.
+
+## Gestión de despliegue
+
+Como se comentó anteriormente, para la etapa de desarrollo la aplicación se desplegó en un entorno virtual (virtualenv) para poder ir probando en un servidor local las modificaciones que se iban realizando en el código en tiempo real.
+
+Esto se ha hecho así para comprobar de inmediato y revertir si fuera necesario, ya que se han modificado áreas críticas del proyecto (la base de datos y algunas áreas del módulo de visualización, además de añadir una página principal).
+
+Para en entorno de pruebas, se utilizó Codacy y Travis asociado al repositorio en Git cuando se hicieron commits. Los commits que se han ido haciendo en las ramas que no han sido la principal han sido para ir subiendo el progreso de los desarrollos de manera constante. Cuando se finalizaron los desarrollos, los futuros commits han sido para acondicionar la plataforma para las pruebas (en cada una de las subramas). Hemos procurado hacer que cada una de las ramas que al final hicieron merge con la principal, superaran todas las pruebas que venían de base con la plataforma (en local), además de las de Travis y las que nosotros agregamos manualmente.
+
+Esto fue posible ya que al inicio del proyecto se asociaron y vincularon las cuentas de Git, Travis y Codacy. Una persona (Ángel) fue el administrador de estas conexiones e integraciones, y fue quien otorgó permisos al resto de miembros para que pudieran operar con estas dos herramientas (proporcionándoles el token). Esto se decidió así para tener un mejor control de las pruebas de integración que se iban realizando.
+
+Se procuró para el despliegue en productivo corregir todos los errores y que el análisis de la calidad realizado por Codacy fuera lo suficientemente satisfactorio.
+
+Por último, para el despliegue en productivo, lo hicimos en Heroku ya cuando Travis pasara todas las pruebas correctamente. Travis tras ejecutar las pruebas envía los resultados por correo a las personas designadas. Si las pruebas pasan bien, Heroku automáticamente lanzará la aplicación y hará que sea accesible para todo el mundo, sin intervención por nuestra parte.
+
+Cabe destacar, como se hizo anteriormente, que al ser una cuenta gratuita de Heroku, el rendimiento de la app es muy deficiente, en algunos casos siendo hasta imposible el interactuar con ella. Esto no es indicativo de que la aplicación no funcione por culpa de errores de desarrollo, sino que simplemente que la capacidad de Heroku es muy limitada para nuestro tipo de cuenta.
+
+En total, se han hecho 3 tipos de despliegue: uno en local, en un entorno virtual (utilizado para el desarrollo, a cargo de cada uno) otro en el repositorio para Travis y Codacy (utilizado por aquellas personas que ejecuten pruebas de código y de funcionamiento de la aplicación) y por último, un despliegue en productivo ejecutado por Ángel tras hacer merge con todas las ramas, ya con la aplicación completamente operativa y funcional.
+
+El orden de los despliegues es ese mismo: local en entorno virtual, Travis/Codacy y por último, productivo. Es imperativo haber realizado los anteriores antes de pasar al siguiente, como mínimo, para haber comprobado el funcionamiento de la aplicación.
+
+Toda la gestión del despliegue fue aprobada por los miembros antes de la etapa del desarrollo, y después de conocer las herramientas a utilizar.
+
+## Gestión de entregas
+
+A lo largo del proyecto, se han realizado varias entregas de la aplicación por parte de todos los miembros: tanto externas como internas.
+
+De manera interna, se han realizado entregas por cada rama que ha querido hacer merge con la principal (almacenamiento), para añadir funcionalidad.
+
+Cuando la funcionalidad se consideraba finalizada, entonces se producía una entrega. La persona entonces anunciaba que había finalizado con el desarrollo. Al ser una entrega de nuestro equipo para nosotros mismos, se considera una entrega interna, y simplemente se hacía commit de ella en Git y se hacía merge de la rama finalizada con la principal de almacenamiento. Esta entrega se hacía para certificar que los desarrollos de funcionalidades habían finalizado.
+
+Al no haber realizado integración con ningún equipo, no se han producido entregas externas con nadie durante la etapa del desarrollo. Si se hubiera producido alguna, entonces se hubieran documentado (se habría incluido la razón de la entrega, el grupo que recibe la entrega, el grupo que la cede y la fecha). Una entrega puede realizarse por integración para combinar funcionalidades, o simplemente por arreglar errores que hayan aparecido en otros módulos por una implantación que se haya realizado por nosotros en nuestro módulo.
+
+Posteriormente, teníamos una entrega externa por cada rama también cuando se pasaban exitosamente las pruebas de Codacy y de Travis, recopilando el código en Git. Esta entrega tenía como fin hacerse para certificar que las pruebas eran exitosas. Esta entrega también es interna a nuestro proyecto, ya que no hay nadie más involucrado.
+
+Por último, la última entrega se considera una entrega externa, ya que es fusionar todas las ramas a la principal de almacenamiento, y posteriormente a la master de Giratina. Una vez se hayan terminado todas las pruebas (y por consiguiente todos los desarrollos) y la aplicación se considere lista para el despliegue, se procederá subiéndola a Heroku, y se considerará realizada la entrega final, con el despliegue realizado en producción (listo para el último milestone, el M4).
+
+Para esta última entrega, a aplicación ha debido pasar toda validación pertinente y haber superado todo requisito de pruebas, al menos de nuestro módulo (ya que no podemos controlar las pruebas y modificaciones que hacen el resto de los grupos tras haber hecho ellos merge en la rama master de Giratina).
+
+Como podemos comprobar, la gestión de entregas está estrechamente vinculada a la gestión del despliegue, ya que una entrega bajo nuestro criterio se considera un despliegue realizado con éxito tras haber aplicado todas las modificaciones para cerrar una etapa (etapa de desarrollo, etapa de pruebas y etapa de producción).
+
+## Ejercicio de propuesta de cambio
+
+En este apartado se va a describir el procedimiento que se debe seguir para realizar un cambio en Decide-Giratina-Almacenamiento.
+
+Los pasos que se deben seguir son los siguientes:
+
+En primer lugar, luego de que el equipo tenga acordada la implementación del cambio, se creará un issue, añadiendo las etiquetas que correspondan. Este será asignado con la mayor brevedad posible a la persona escogida por el equipo para desarrollar el cambio en cuestión. La issue deberá añadirse al equipo correspondiente (EGC-Giratina-Almacenamiento) en la columna To do.
+
+Si la persona del equipo designada para la issue no tiene ningún otro issue asignado deberá crear una rama (con un nombre orientativo a la issue) para trabajar en dicha rama. En caso de disponer ya de una rama de trabajo, el mismo valorará la posibilidad de crear una nueva o de seguir trabajando en la suya según la necesidad que considere oportuna. 
+
+En cuanto la persona del equipo que tenga asignada dicha issue, empiece a trabajar en ella, se deberá mover la issue en GitHub Projects de To do a In progress.
+
+Los commits solo se efectuarán una vez el issue esté arreglado, o en caso de ser una funcionalidad sea implementada. O en su defecto si una parte del issue o la implementación funcionan y están testadas se podrá realizar un commit como punto de “salvado”. 
+
+Una vez terminada la issue, se procederá a comprobar que funciona correctamente desplegado en todos nuestros entornos de trabajo. Si el resultado es satisfactorio se procederá con el merge a la rama de la que dependa.
+
+Para la realización del merge, es preciso primero realizar un git checkout “nombre de la rama de un nivel inferior” y se realizará un git pull origin “nombre de la rama a mergear”(NOTA: para el merge con nuestra rama principal “Almacenamiento”, solo Ángel González Pérez está autorizado para ello).
+
+Una vez solucionados los posibles conflictos se realiza un commit para salvar la fusión de ramas. 
+
+En el merge hacia nuestra rama principal (almacenamiento) Ángel González Pérez será el encargado de solventar los posibles conflictos con la ayuda si fuera necesaria del autor de dicho/s issue/s. Una vez solucionados los conflictos, se realizarán todo tipo de pruebas en servidor local para verificar que en el merge no se ha perdido ninguna funcionalidad o ha aparecido algún problema. Si existes algún problema Ángel González Pérez y el responsable del issue tratarán de resolverlo. 
+
+Una vez comprobadas las funcionalidades se realizará un commit para salvar el merge y darlo por bueno.
+ 
+Para finalizar el procedimiento, se moverá la issue en el project de GitHub de In progress a Done.
+
+## Conclusiones y trabajo futuro
+
+A lo largo de toda la carrera y por desgracia, esta es la primera vez en las que nos encontramos con que tenemos que trabajar con un proyecto de gran tamaño, incidiendo sólo en una parte de él (un módulo). Por lo que nos hemos visto obligados a realizar tareas de las que no teníamos conocimiento o que no estábamos familiarizados. 
+
+En concreto, este proyecto nos ha servido para aprender nuevos aspectos en el desarrollo de software que la mayoría del equipo no conocíamos su existencia, como la automatización de pruebas(Travis, flake, Codacy o locust) o el despliegue en plataformas cloud como Heroku. Por otra lado, tuvimos que aprender Django, ya que ninguno había utilizado ese framework anteriormente, sin embargo hemos visto que la curva de aprendizaje es lenta inicialmente y una tenemos una buena base se puede avanzar más rápidamente.
+
+Al no estar acostumbrados a trabajar con grupos de tanta gente, la comunicación con todos los miembros de la organización fue difícil, esto, junto a la falta de tiempo, hizo que la gran parte de equipos no se pudiera integrar el trabajo de cada módulo. Aunque dentro de nuestro módulo había una mejor comunicación, también tuvimos dificultades a la hora de reunirnos, ya que era difícil concertar un día y hora que nos fuese conveniente para todos los del equipo, aun así se han podido solventar la mayoría de problemas e incidencias que han ido surgiendo.
+
+De todos modos, por la estructura seguida en clase hemos aprendido, aunque sea solo a grandes rasgos, el procedimiento y la carga de trabajo que ello significa. El mayor problema que hemos detectado es que en muchas opciones que teníamos de mejora, implicaba la integración con más de un equipo. Si la coordinación dentro de nuestro propio módulo ya era dificultosa por los distintos horarios y quehaceres, en cuanto sumamos la variable de la integración se dificulto más. 
+
+Como conclusión, en la que coincidimos todo el equipo, sacamos una visión de lo que es un proyecto en común donde trabaja mucha gente. Por desgracia puede que no lleguemos a poder apreciar la magnitud de este sea por el escaso tiempo o por otras dificultades.
+
+Esta simulación nos permite ver de antemano las dificultades con las que tendremos que lidiar el día de mañana en nuestro futuro lugar de trabajo. 
+
+Una funcionalidad nueva que podría ser desarrollada para el siguiente año es el cambio en la identificación del usuario, actualmente se basa en generar un número de forma secuencial al crear uno nuevo, pero si se usara el DNI o otro documento de identificación(que nos asegurare que el usuario es único) por ejemplo 11111111A, y la obligatoriedad de guardar su edad. Estos cambios nos permitirían una mayor facilidad al administrar y visualizar los votos, por ejemplo se podrían realizar búsquedas en las votaciones según la edad o la nacionalidad,y también se podrían limitar por las mismas.
+
+Otra funcionalidad que ha quedado pendiente de implementar ha sido el poder loguearse en la vista de “changevote” para poder acceder (de forma privada y segura) a el historial personal de votos, dada la falta de tiempo no ha sido posible implementar el loguin.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
