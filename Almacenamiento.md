@@ -18,9 +18,9 @@
 
 ## Enlaces de interés
 
-[Repositorio de codigo](https://github.com/EGC-GIRATINA/decide/wiki/Almacenamiento#diario-del-equipo)
-[Sistema desplegado](https://decide-giratina-almacenamiento.herokuapp.com)
-[Diario de equipo](https://github.com/EGC-GIRATINA/decide/wiki/Almacenamiento#diario-del-equipo)
+* [Repositorio de codigo](https://github.com/EGC-GIRATINA/decide/wiki/Almacenamiento#diario-del-equipo)
+* [Sistema desplegado](https://decide-giratina-almacenamiento.herokuapp.com)
+* [Diario de equipo](https://github.com/EGC-GIRATINA/decide/wiki/Almacenamiento#diario-del-equipo)
 
 ## Diario del equipo
 
