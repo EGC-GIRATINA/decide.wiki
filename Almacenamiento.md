@@ -138,6 +138,10 @@ El equipo Decide-Giratina-Almacenamiento (originalmente de seis) se subdividió 
 
 El equipo formado por David Sanchez y Roger Queralt ha realizado el cambio de impedir que se pueda votar más de una vez, es decir el sobrescribir votos en cabina, también se ha encargado de realizar una página de inicio para el "localhost:8000" que mediante botones nos reconduce a varias funcionalidades, otra funcionalidad añadida ha sido una vista "changevote" la cual nos muestra todas las votaciones que tenga hechas el usuario en cuestión, permitiendo modificar el voto (para esta funcionalidad ha sido preciso modificar "booth.html"). Por último, se ha modificado el modelo "voto" para que este pueda contener otros atributos como la ip, sexo, región, data, etc. con todas las adaptaciones al sistema que ello conlleva (únicamente en el apartado de store).
 
+El equipo formado originalmente por Luis Rodríguez Vidosa y Gonzalo Trabado García y posteriormente sólo por Luis, se encargó del cambio de la migración de base de datos a un modelo no relacional en MongoDB. Estos cambios están facilitados por un tutorial de como instalar MongoDB en el archivo Readme y la configuración correcta de la base de datos en un archivo local_settings_mongo.py plantilla.
+
+Debido a la baja inesperada de Gonzalo Trabado, David Morales pasa del equipo que originalmente formaba con Ángel Gónzalez al equipo de implementación de MongoDB con Luís Rodríguez. Durante unas semanas de trabajo se intenta implementar a través de Docker el cambio a base de datos mongodb que realiza Luís en local. Tras ver que se es incapaz de conseguirlo por numerosos problemas con docker y docker-compose a los que no se le encuentra solución, David Morales forma un nuevo subgrupo. Este subgrupo se encarga de preparar el proyecto para realizar pruebas en Travis, corriendo los tests necesarios, así como la corrección del código según las directrices de estilo marcadas por Flake8 y Codacy. Posteriormente, se implementa el despliegue de la aplicación en Heroku automáticamente desde Travis.
+
 
 ### Indicadores del proyecto
 
@@ -180,6 +184,31 @@ A continuación se explicará con detalle las funcionalidades implementadas y el
 
 Al iniciar la aplicación nos encontramos que la ruta vacía no tiene contenido, hay que acceder al admin directamente, y una vez dentro de este panel tenemos la opción de ir a “visit page” lo que nos llevaba a esa ruta vacía y nos seguía dando el mismo problema. Para solucionarlo se ha creado una página inicial en html utilizando css para la configuración de estilos, la cual contiene una breve presentación de nuestro módulo (integrantes y trabajo realizado) y botones con links para ver el trabajo hecho. Una vez creada solo se ha tenido que añadir la url en el caso de que la ruta no contenga nada y el fichero .html en la carpeta templates.
 
+**Base de datos no relacional **
+Una de las funcionalidad implementadas es una base de datos no relacional, haciendo una migración a mongodb desde postgresql. Para hacer esta migración, una vez instaladas las dependencias del archivo _requirements.txt_ y ayudandonos del archivo _local_settings_mongo.py_ para configurar nuestro _local_settings.py_ , se debe hacer lo siguiente:
+
+1. Actualizamos la lista de paquetes para tener la versión más reciente de listados de repositorios: `sudo apt update`
+
+2. Se instala el propio paquete de MongoDB: `sudo apt install mongodb-org 
+ `  
+3. Iniciamos el servicio de MongoDB y lo habilitamos para que inicie junto al sistema, siendo esto último opcional.
+`sudo service mongod start`
+`sudo service mongod enable`
+
+4. A continuación pasamos a crear y configurar la base de datos, para ello abrimos mongo shell con el comando `mongo`
+Vamos a la base de datos admin y creamos un usuario root `use admin`y `db.createUser({user:"admin", pwd:"admin123", roles:[{role:"root", db:"admin"}]})`
+
+5. Creamos nuestra base de datos y nuestro propio usuario administrador `use mongodb` y `db.createUser({user:"admin", pwd:"admin123", roles:[{role:"dbAdmin", db:"mongodb"}]})`
+
+6. Salimos de mongo
+
+7. Entramos en la carpeta del proyecto (cd decide) y realizamos la primera migración:
+    `manage.py makemigrations`
+    `manage.py migrate`
+
+8. Finalmente ya podremos lanzar el servidor y este estará configurado correctamente con la base de datos no relacional de MongoDB: `./manage.py runserver`
+
+
 **Realización de backups**
 
 Para hacer que las copias de seguridad se ejecuten de manera automática, al lanzarse el servidor se registra un cronograma de trabajo (cronjob) que establece los trabajos que han de ejecutarse cada X tiempo.
@@ -212,6 +241,8 @@ Esta implementación está enfocada sobretodo para evitar posibles colapsos en e
 Creemos muy importante esta funcionalidad puesto que un usuario con malas intenciones podría crear un script de forma muy sencilla en la que se estuviera modificando el voto constantemente, lo que podría sobrecargar el sistema.
 
 ## Visión global del proceso de desarrollo
+
+
 
 ### Entorno de desarrollo
 
