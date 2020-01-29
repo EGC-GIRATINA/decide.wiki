@@ -240,6 +240,36 @@ Esta implementación está enfocada sobretodo para evitar posibles colapsos en e
 
 Creemos muy importante esta funcionalidad puesto que un usuario con malas intenciones podría crear un script de forma muy sencilla en la que se estuviera modificando el voto constantemente, lo que podría sobrecargar el sistema.
 
+** Integración continua**
+
+Se prepara una configuración de integración continua en Travis CI para la realización de diferentes pruebas de funcionamiento y calidad, de modo que la aplicación pueda ser probada antes de su despliegue. Para ello se incluye el archivo ‘.travis.yml’ a la raiz del repositorio. En este archivo se le indica a Travis CI las diferentes acciones a realizar:
+* Entorno de despliegue: Python 3.6, base de datos postgress 9.4 y rama ‘almacenamiento’ del repositorio git de nuestro proyecto.
+* Acciones a realizar antes de ejecutar el script: añadir el contenido de ‘local_settings.travis.py’ al archivo ‘local_settings,py’ para el correcto funcionamiento de la aplicación y creación de la base de datos y de su superusuario. Además se instalan las dependencias establecidas en el archivo ‘requirements.txt’
+* Ejecución del script: migración de la base de datos y ejecución del banco de pruebas.
+
+**Pruebas de Calidad del Código**
+
+Se incluye al archivo ‘.travis.yml’ una serie de comandos para ejecutar pruebas de estilo del código con Flake8 y Codacy. Usando estas herramientas se han corregido los defectos encontrados en todo el código del proyecto, no solo en la parte relacionada con nuestro equipo. Algunas de las diferentes incidencias solucionadas son las siguientes:
+
+* E701 Multiple statement on one line (colon).
+* W504 Line break occurred after a binary operator
+* E127 Continuation line over-indented for hanging indent
+* E128 Continuation line under-indented for hanging indent
+* E251 Unexpected spaces around keyword / parameter equals
+
+Con la realización de estas pruebas se han conseguido solucionar más de 100 incidencias, bajando un 15% la cantidad de issues detectadas por Codacy.
+
+**Despliegue en Heroku**
+
+Se incluye en el archivo ‘.travis.yml’ lo necesario para realizar un despligue en Heroku una vez realizado correctamente el build en Travis CI. Además se incluye el archivo ‘procfile’ donde se le indica a Heroku como preparar el repositorio para el despliegue y el comando para lanzar Decide.
+
+La aplicación se despliega en la siguiente dirección: https://decide-giratina-almacenamiento.herokuapp.com
+
+Las credenciales para acceder al panel de administración son:
+* Usuario: root
+* Contraseña: 1234root
+
+
 ## Visión global del proceso de desarrollo
 
 Todo empezó en una reunión en horario de clase con todos los equipos de la organización. Donde sirvió de punto inicial para conocer a la gente que formaba parte de los otros módulos, también se empezaron a debatir las posibles integraciones entre todos los de Giratina. Al finalizar, llegamos al consenso de crear un fork del repositorio inicial y  crear una rama protegida para que ese fuese nuestro punto de unificación, ya que todos pensamos en integrarnos. Esta rama llamada ‘master2’ tenía asignado un miembro de cada módulo encargado de mergear cada módulo a ella, en nuestro caso Ángel. Y por último se creó, una rama por cada módulo la cual sería el punto de unión entre los integrantes de su respectivo equipo, en nuestro caso tenemos la rama almacenamiento.
