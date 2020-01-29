@@ -12,7 +12,7 @@
 * Ángel González Pérez (9)
 * David Morales Llucia (7)
 * Roger Queralt Prunera (10)
-* Luis Rodríguez Vidosa (3)
+* Luis Rodríguez Vidosa (2)
 * David Sánchez Benaiges (10)
 * Gonzalo Trabado García (abandonó en diciembre)
 
@@ -197,9 +197,9 @@ Este es el funcionamiento del sistema de copias de seguridad automatizado, y có
 
 **Modificación del panel de votos con nuevos campos**
 
-Para poder añadir más atributos a los votos vimos que teníamos que modificar su modelo, para ello se añadieron estos nuevos campos en el fichero de modelo asignándoles un formato y un valor por defecto como que la ciudad fuese un campo de texto y su valor fuese Sevilla. Una vez tenemos esto se crean los archivos de migración para que los cambios que queremos hacer se apliquen a la base de datos que nos interesa, en este caso la de ‘store_vote’. Para que estos nuevos atributos no ocasionen ningún problema en la creación de un nuevo voto, puesto que no existe ninguna integración con otros módulos,  en el archivo de las vistas se han generado unos valores predefinidos y válidos para cada uno de ellos en el método ‘post’. 
+Para poder añadir más atributos a los votos vimos que teníamos que modificar su modelo, para ello se añadieron estos nuevos campos en el fichero de modelo asignándoles un formato y un valor por defecto como que la ciudad fuese un campo de texto y su valor Sevilla. Una vez tenemos esto se crean los archivos de migración para que los cambios que queremos hacer se apliquen a la base de datos que nos interesa, en este caso la de ‘store_vote’. Para que estos nuevos atributos no ocasionen ningún problema en la creación de un nuevo voto, puesto que no existe ninguna integración con otros módulos,  en el archivo de las vistas se han generado unos valores predefinidos y válidos para cada uno de ellos en el método ‘post’. 
 
-En el archivo admin de nuestro módulo se ha modificado el modelo de administrador para que en el panel de los votos se puedan ver más campos de los que se mostraban anteriormente como la hora de votación, el sexo o la ip, una herramienta para filtrar según atributos de interés como el identificador, sexo y ciudad, y una opción para ordenar según sexo e ips.
+En el archivo admin de nuestro módulo se ha modificado el modelo de administrador para que en el panel de los votos se puedan ver más campos de los que se mostraban anteriormente como la hora de votación, el sexo o la ip, una herramienta para filtrar según atributos de interés como el sexo o la ciudad, y una opción para ordenar según sexo e ips.
 
 **Modificación de votos por parte del usuario**
 
@@ -228,6 +228,16 @@ Una vez instaladas las máquinas con Ubuntu, necesitamos instalar la versión 3.
 Entre todos decidimos que la mejor manera de trabajar sería en local con entornos virtuales debido a que teníamos bastantes problemas con docker. Cuando se crean los entornos virtuales
 
 Como IDE hemos usado la versión 1.41 de Visual Studio Code, ya que la mayoría de los integrantes lo habían usado anteriormente y es de fácil aprendizaje.
+
+Para empezar a trabajar, una vez iniciada la maquina Ubuntu y tener todo lo nombrado anteriormente instalado, se necesitarán seguir los siguientes pasos:
+
+1. Crear el entorno virtual y se activa con source /bin/activate
+2. Clonar el repositorio Git a la carpeta correspondiente.
+3. Instalar las dependencias del proyecto `pip3 install -r requirements.txt`
+4. Para crear nuestra base de datos y el usuario seguimos los siguientes comandos: `sudo su -postgres`, `psql-c "createuserdecide with password'decide'"` y `psql-c "createdatabasedecide ownerdecide"`
+5. Migrar la base de datos `python3 manage.py migrate` 
+6. Crear un super usuario `python3 manage.py createsuperuser`
+7. Ejecutar los modulos `python3 manage.py runserver`
 
 ## Gestión de incidencias
 
