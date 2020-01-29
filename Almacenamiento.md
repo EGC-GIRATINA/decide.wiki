@@ -242,6 +242,25 @@ Creemos muy importante esta funcionalidad puesto que un usuario con malas intenc
 
 ## Visión global del proceso de desarrollo
 
+Todo empezó en una reunión en horario de clase con todos los equipos de la organización. Donde sirvió de punto inicial para conocer a la gente que formaba parte de los otros módulos, también se empezaron a debatir las posibles integraciones entre todos los de Giratina. Al finalizar, llegamos al consenso de crear un fork del repositorio inicial y  crear una rama protegida para que ese fuese nuestro punto de unificación, ya que todos pensamos en integrarnos. Esta rama llamada ‘master2’ tenía asignado un miembro de cada módulo encargado de mergear cada módulo a ella, en nuestro caso Ángel. Y por último se creó, una rama por cada módulo la cual sería el punto de unión entre los integrantes de su respectivo equipo, en nuestro caso tenemos la rama almacenamiento.
+
+Posteriormente, en otra reunión entre los miembros del Almacenamiento, se decidieron cuáles serían las nuevas implementaciones al sistema y dividimos el trabajo a realizar en grupos de dos y así distribuir la carga de trabajo, para ello se crearon subramas para poder trabajar de manera paralela (como se explica en la gestión del código). Así cada uno no crea conflictos de código con el resto hasta el momento realizar merge en nuestra rama principal de ‘almacenamiento’ y trabajar de paralelamente. También se analizaron las posibilidades de integración con el resto de los módulos ya que así se había hablado, entonces vimos que en nuestra organización tendríamos que llegar a un acuerdo con votación y visualización, debido a la ausencia de cabina. Ya que uno de nuestros cambios era el obtener más datos de los que había a través del voto y realizar un posterior envió de estos.
+
+Una vez pasado el M1 se presentó entre los miembros del equipo un formato de plantillas determinado para las ‘issues’ y a los ‘commits’ realizados ya que eso nos iba facilitar la evolución del proyecto y mejoraría la comunicación entre los programadores. 
+
+En una nueva reunión con el resto de la organización, llegamos a un acuerdo con el módulo de Visualización para enviar ciertos datos que necesitaban de los votantes. Entonces nosotros contactamos con Votación, ya que eran el módulo con el que teníamos la dependencia directa. Al denegar la petición se decidió el no integrarse con el resto y así se lo comunicamos a Visualización. 
+
+Pasado el M2 y sin previo aviso uno de los miembros abandonó, debido a que aprobó el examen de diciembre. Por eso decidimos reestructurar los equipos de dos, ya que Luis se había quedado solo, David Morales decidió ayudarle en todo lo posible en la migración a una base de datos no relacional, dejando así solo a Ángel, ya que tenían un poco avanzado su parte previamente.
+
+En los siguientes días se crearon las ‘issues’ a hacer en nuestro proyecto de la organización, ya que hasta entonces se había hecho trabajo de manera local únicamente. 
+
+Unos días antes al M3 se realizó una reunión para ver el estado de todas las implementaciones, las de Roger y David Sánchez estaban casi finalizadas a falta de pequeños arreglos, las cuales eran la ampliación de campos guardados en una votación y el cambio de voto en una votación respectivamente, sin embargo, el resto del equipo, excepto Ángel que tenía la creación de backups pero le faltaba la integración con la aplicación, no presentó nada funcional así que se decidió entregar en el M4.
+
+En el momento en que ha aparecido algún problema dentro de la implementación, el miembro ha seguido los estándares establecidos en el equipo y se ha podido interactuar con el afectado, aunque ha habido algunos que no se han podido solventar.
+
+Cuando cada miembro ha comprobado el correcto funcionamiento de su nueva implementación y pasando los tests respectivos, realiza un commit y push, se procede al merge entre ramas, en el caso de David y Roger(los encargados de las ramas almacenamiento_panel y almacenamiento_panel_roger). En este caso concreto han aparecido conflictos ya que se ha trabajado en un mismo archivo, por lo que una vez arreglados se ha realizado un commit y push nuevamente. Entonces una vez pasados las pruebas correspondientes, podemos dar el estado el ‘issue’ creado a terminado. Este sería el proceso utilizado para la integración entre cualquiera de las implementaciones de nuestro modulo. En el caso que nos hubiéramos integrado con el resto de la organización, una vez pasado este proceso en nuestra rama, se hubiese tenido que pasar por el encargado de nuestro equipo para hacer peticiones pull-request a la rama ‘master2’ y mergear los nuevos cambios.
+
+Aquí están unas imágenes de las partes funcionales implementadas:
 
 
 ### Entorno de desarrollo
