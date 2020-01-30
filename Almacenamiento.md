@@ -221,16 +221,24 @@ Vamos a la base de datos admin y creamos un usuario root `use admin`y `db.create
 
 Para hacer que las copias de seguridad se ejecuten de manera automática, al lanzarse el servidor se registra un cronograma de trabajo (cronjob) que establece los trabajos que han de ejecutarse cada X tiempo.
 
-En primer lugar, en settings.py de decide/decide registramos el nombre del trabajo para diferenciarlo del resto (si hubiera más de uno), además de la frecuencia de trabajo que deseamos que tenga, y posteriormente en cualquier lugar establecemos una clase que tenga de nombre el trabajo que acabamos de crear, para poder enlazarlo y que los paquetes puedan localizarlo y lanzarlo.
+Para acceder a esta funcionalidad, hay que estar logueado como administrador. Una vez realizado, vamos a /admin/store/backup, y allí podemos ver las copias de seguridad que tengamos en la carpeta /store/backup, junto a diversas opciones.
 
-Dentro de esta clase establecemos tiempos y frecuencia, además de extender a la lase Schedule, para poder hacer que se ejecute en el tiempo. Por último, dentro del método “do(self)”, escribimos la acción que queremos que haga este trabajo, en este caso, hacer copias de seguridad, lo cual indicamos de la siguiente manera:
+Cuando se crea una copia de seguridad con el botón, se envía un POST (mediate un formulario), y se llama a un método en la vista STORE, que ejecuta el comando para crear una copia de base de datos, en la carpeta predefinida. Una vez realizada, se le devuelve a la vista de backups, mostrando la nueva copia realizada.
+
+Cuando restauramos una copia de seguridad, se envía un POST (también mediante un formulario), y se llama a otro método en la vista STORE, que, con el nombre pasado como parámetro, busca ese archivo entre todas las copias, y lo restaura, a su vez eliminándolo.
+
+De manera similar, cuando eliminamos una copia de seguridad, enviamos otro POST, pasándole el nombre de la copia de seguridad que deseamos eliminar. Un método se encarga de buscar el archivo y eliminarlo, para posteriormente devolver al usuario a la vista, sin la copia de seguridad que acabamos de eliminar.
+
+Para automatizar la creación de copias de seguridad, en settings.py de decide/decide registramos el nombre del trabajo para diferenciarlo del resto (si hubiera más de uno), además de la frecuencia de trabajo que deseamos que tenga, y posteriormente en cualquier lugar establecemos una clase que tenga de nombre el trabajo que acabamos de crear, para poder enlazarlo y que los paquetes puedan localizarlo y lanzarlo.
+
+Dentro de esta clase establecemos tiempos y frecuencia para poder hacer que se ejecute en el tiempo. Por último, dentro del método escribimos la acción que queremos que haga este trabajo, en este caso, hacer copias de seguridad, lo cual indicamos de la siguiente manera:
 `management.call_command(‘dbbackup’)`
 
 Esto no es más que una llamada a este paquete que hemos instalado, como si lo ejecutáramos en una ventana del terminal.
 
 Nada más ejecutarlo, se nos deposita un archivo de copia de seguridad en nuestra carpeta predefinida.
 
-Este es el funcionamiento del sistema de copias de seguridad automatizado, y cómo se ha llevado a cabo.
+Se ha decidido simplificar el método de esta manera, y definir rutas y tiempos en el settings.py, ya que para cambiar tiempos y frecuencias, hay que parar los trabajos Cronjob, y volver a lanzarlos.
 
 **Modificación del panel de votos con nuevos campos**
 
