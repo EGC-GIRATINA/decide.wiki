@@ -24,7 +24,7 @@
 
 ## Diario del equipo
 
-### [Acta 1   10-11-2019](https://github.com/egc-giratina/decide/wiki/Almacenamiento#acta1)
+### Acta 1
 
 1. Asistentes en la primera reunión
 
@@ -45,7 +45,7 @@
 
 Aprovechando el estar presentes los 6 integrantes del grupo aprovechamos para revisar los issues propuestos, para identificar posibles puntos de interés o objetivos a cumplir.
 
-### [Acta 2  13-11-2019](https://github.com/egc-giratina/decide/wiki/Almacenamiento#acta2)
+### Acta 2
 
 1. Asistentes en la primera reunión
 
@@ -70,7 +70,7 @@ Se aprovecha el final de la reunión para hablar sobre la formación de 3 subgru
 
 Cada sub-equipo escoge uno o más issues de los hablados en la 1ra Reunión punto 2.
 
-### [Acta 3   17-12-2019](https://github.com/egc-giratina/decide/wiki/Almacenamiento#acta3)
+### Acta 3 
 
 1. Asistentes 
 
@@ -90,7 +90,7 @@ El equipo de visualización nos manda una propuesta de integración ([Anexo 1](h
 
 El integrante del equipo Gonzalo Trabado García abandona el grupo puesto que aprueba el examen de recuperacion de diciembre (no estábamos al corriente de su situación). Por lo que nos vemos obligados a reestructurar un poco el reparto de trabajo y el volumen de este.
 
-### [Acta 4    2-1-2020](https://github.com/egc-giratina/decide/wiki/Almacenamiento#acta4)
+### Acta 4 
 
 1. Asistentes 
 
@@ -104,9 +104,9 @@ El integrante del equipo Gonzalo Trabado García abandona el grupo puesto que ap
 
 **2.1: Anulación de integración.**
 
-Tras pedir a Cabina que se nos pasara nuevos datos en el voto estos (pasado mucho tiempo…) nos contestaron que la dependencia no caía solo en Votación, que también se veía implicado el módulo de Cabina, por lo que finalmente desechamos la idea de la integración. Se adjunta la respuesta que se dio al equipo de Visualización al recibir la respuesta de Votación ([Anexo 2](https://drive.google.com/open?id=1muxN5fGCG9NnPHhMwh-ghKw_PUgAqOPR))
+Tras pedir a Votación que se nos pasaran nuevos datos en el voto, estos (pasado bastante tiempo) nos contestaron que la dependencia no caía solo en Votación, que también se veía implicado el módulo de Censo, por lo que finalmente desechamos la idea de la integración. Se adjunta la respuesta que se dio al equipo de Visualización al recibir la respuesta de Votación ([Anexo 2](https://drive.google.com/open?id=1muxN5fGCG9NnPHhMwh-ghKw_PUgAqOPR))
 
-### [Acta 5   8-1-2020](https://github.com/egc-giratina/decide/wiki/Almacenamiento#acta5)
+### Acta 5 
 
 1. Asistentes 
 
@@ -145,6 +145,13 @@ Debido a la baja inesperada de Gonzalo Trabado, David Morales pasa del equipo qu
 
 ### Indicadores del proyecto
 
+| Miembros del equipo | Horas | Commits | LoC | Tests | Issues | Descripción |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
+|  Ángel González Pérez | 39 |  |  |  |  |  | 
+| David Morales Llucia  |  |  |  |  |  |  | 
+| Roger Queralt Prunera  | 50 |  |  |  | 2 | Evitar votar multiples veces, vista para el cambio de voto por el mismo usuario | 
+| Luis Rodríguez Vidosa  | ~ |  |  |  |  |  | 
+| David Sánchez Benaiges | 45 |  |  | 1 | 3 | Creación de una homepage, augmento de datos almacenados en el voto, cambio de vista del panel de votos | 
 
 
 ### Integración con otros equipos
@@ -594,7 +601,7 @@ Para finalizar el procedimiento, se moverá la issue en el project de GitHub de 
 
 ## Conclusiones y trabajo futuro
 
-A lo largo de toda la carrera y por desgracia, esta es la primera vez en las que nos encontramos con que tenemos que trabajar con un proyecto de gran tamaño, incidiendo sólo en una parte de él (un módulo). Por lo que nos hemos visto obligados a realizar tareas de las que no teníamos conocimiento o que no estábamos familiarizados. 
+A lo largo de toda la carrera, esta es la primera vez en las que nos encontramos con que tenemos que trabajar con un proyecto de gran tamaño, incidiendo sólo en una parte de él (un módulo). Por lo que nos hemos visto obligados a realizar tareas de las que no teníamos conocimiento o que no estábamos familiarizados. 
 
 En concreto, este proyecto nos ha servido para aprender nuevos aspectos en el desarrollo de software que la mayoría del equipo no conocíamos su existencia, como la automatización de pruebas(Travis, flake, Codacy o locust) o el despliegue en plataformas cloud como Heroku. Por otra lado, tuvimos que aprender Django, ya que ninguno había utilizado ese framework anteriormente, sin embargo hemos visto que la curva de aprendizaje es lenta inicialmente y una tenemos una buena base se puede avanzar más rápidamente.
 
