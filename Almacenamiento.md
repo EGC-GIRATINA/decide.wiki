@@ -147,12 +147,26 @@ Debido a la baja inesperada de Gonzalo Trabado, David Morales pasa del equipo qu
 
 | Miembros del equipo | Horas | Commits | LoC | Tests | Issues | Descripción |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-|  Ángel González Pérez | 39 | 56 | 182 | 4 | 4 | Creación de un sistema automático y manual de copias de seguridad | 
+|  Ángel González Pérez | 39 | 10 | 182 | 4 | 4 | Creación de un sistema automático y manual de copias de seguridad | 
 | David Morales Llucia  |  |  |  |  |  |  | 
-| Roger Queralt Prunera  | 50 |  |  |  | 2 | Evitar votar multiples veces, vista para el cambio de voto por el mismo usuario | 
+| Roger Queralt Prunera  | 50 | 9 | 203 | "2" | 2 | Evitar votar multiples veces, vista para el cambio de voto por el mismo usuario | 
 | Luis Rodríguez Vidosa  | ~ |  |  |  |  |  | 
-| David Sánchez Benaiges | 45 |  |  | 1 | 3 | Creación de una homepage, augmento de datos almacenados en el voto, cambio de vista del panel de votos | 
+| David Sánchez Benaiges | 45 | 8 | 185 | 1 | 3 | Creación de una homepage, augmento de datos almacenados en el voto, cambio de vista del panel de votos | 
 
+"Tests diseñados pero no implementados"
+
+Para calcular los indicadores hemos seguido el siguiente procedimiento:
+
+* Cuenta manual de insertions y deletions y commits o a través de la herramienta git fame.
+* Aproximación de horas dedicadas a la redacción de la documentación y la implementación de código.
+
+Para el uso de la herramienta encontrada git fame, requiere seguir los siguientes pasos:
+
+1. `sudo apt-get install python-pip python-dev build-essential`
+2. `pip install --user git-fame`
+3. Nos situamos al repositorio que nos interesa saber los datos y se usa el comando `git fame`
+
+Esta herramienta nos permite hacernos una idea aproximada de las inserciones de lineas de codigo y commits realizados por cada uno de los usuarios que han trabajado en el repositorio.
 
 ### Integración con otros equipos
 
@@ -191,7 +205,7 @@ A continuación se explicará con detalle las funcionalidades implementadas y el
 
 Al iniciar la aplicación nos encontramos que la ruta vacía no tiene contenido, hay que acceder al admin directamente, y una vez dentro de este panel tenemos la opción de ir a “visit page” lo que nos llevaba a esa ruta vacía y nos seguía dando el mismo problema. Para solucionarlo se ha creado una página inicial en html utilizando css para la configuración de estilos, la cual contiene una breve presentación de nuestro módulo (integrantes y trabajo realizado) y botones con links para ver el trabajo hecho. Una vez creada solo se ha tenido que añadir la url en el caso de que la ruta no contenga nada y el fichero .html en la carpeta templates.
 
-**Base de datos no relacional **
+**Base de datos no relacional**
 
 Una de las funcionalidad implementadas es una base de datos no relacional, haciendo una migración a mongodb desde postgresql. Para hacer esta migración, una vez instaladas las dependencias del archivo _requirements.txt_ y ayudandonos del archivo _local_settings_mongo.py_ para configurar nuestro _local_settings.py_ , se debe hacer lo siguiente:
 
@@ -256,7 +270,7 @@ Esta implementación está enfocada sobretodo para evitar posibles colapsos en e
 
 Creemos muy importante esta funcionalidad puesto que un usuario con malas intenciones podría crear un script de forma muy sencilla en la que se estuviera modificando el voto constantemente, lo que podría sobrecargar el sistema.
 
-** Integración continua**
+**Integración continua**
 
 Se prepara una configuración de integración continua en Travis CI para la realización de diferentes pruebas de funcionamiento y calidad, de modo que la aplicación pueda ser probada antes de su despliegue. Para ello se incluye el archivo ‘.travis.yml’ a la raiz del repositorio. En este archivo se le indica a Travis CI las diferentes acciones a realizar:
 * Entorno de despliegue: Python 3.6, base de datos postgress 9.4 y rama ‘almacenamiento’ del repositorio git de nuestro proyecto.
