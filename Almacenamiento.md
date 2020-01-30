@@ -308,6 +308,11 @@ Cuando cada miembro ha comprobado el correcto funcionamiento de su nueva impleme
 
 Aquí están unas imágenes de las partes funcionales implementadas:
 
+* [Página inicial](https://drive.google.com/open?id=1u65StkTOmJJZah_IGX3LdG-eemmX595e)
+* [Listado de Backups](https://drive.google.com/open?id=1p56-KxaLYbNKjl3qdMkJ9rSpEM3FLDqS)
+* [Listado para cambiar el voto](https://drive.google.com/open?id=1GUP5Y9y88ZVv2bj8WC6KttT0A-hSrtv9)
+* [Panel de votos](https://drive.google.com/open?id=1zzgFpKRX3ei50LGx40LbyQ42TiSsmjce)
+
 
 ### Entorno de desarrollo
 
