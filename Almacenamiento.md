@@ -180,7 +180,7 @@ Nuestras cambios sobre la primera versión han sido:
   * La edad del votante
   * La dirección ip desde la que se ha votado
   * La ciudad desde donde se ha votado
-* Editar el voto por el mismo votante
+* Creación de una vista para editar el voto por el mismo votante
 
 En las primeras semanas tuvimos algunos problemas en utilizar de manera correcta las tecnologías explicadas en las prácticas, ya que ninguno había trabajado anteriormente con ellas solo Git y un ligeramente con Python. Por lo que dedicamos bastante tiempo en investigar y aprender a manejarnos con ellas.
 Una vez teníamos una base de conocimientos, analizamos el funcionamiento de la base de datos de la aplicación y como se guardaban los votos, ya que es lo que nos interesa para mejorar nuestro módulo.
@@ -192,6 +192,7 @@ A continuación se explicará con detalle las funcionalidades implementadas y el
 Al iniciar la aplicación nos encontramos que la ruta vacía no tiene contenido, hay que acceder al admin directamente, y una vez dentro de este panel tenemos la opción de ir a “visit page” lo que nos llevaba a esa ruta vacía y nos seguía dando el mismo problema. Para solucionarlo se ha creado una página inicial en html utilizando css para la configuración de estilos, la cual contiene una breve presentación de nuestro módulo (integrantes y trabajo realizado) y botones con links para ver el trabajo hecho. Una vez creada solo se ha tenido que añadir la url en el caso de que la ruta no contenga nada y el fichero .html en la carpeta templates.
 
 **Base de datos no relacional **
+
 Una de las funcionalidad implementadas es una base de datos no relacional, haciendo una migración a mongodb desde postgresql. Para hacer esta migración, una vez instaladas las dependencias del archivo _requirements.txt_ y ayudandonos del archivo _local_settings_mongo.py_ para configurar nuestro _local_settings.py_ , se debe hacer lo siguiente:
 
 1. Actualizamos la lista de paquetes para tener la versión más reciente de listados de repositorios: `sudo apt update`
@@ -302,7 +303,7 @@ Aquí están unas imágenes de las partes funcionales implementadas:
 
 ### Entorno de desarrollo
 
-Todos los miembros de Devide-Giratina-Almacenamiento ha utilizado ha utilizado una propia máquina virtual con Ubuntu Desktop 18.04.3 LTS, para ello hemos usado la versión 6.1.2 de VirtualBox como software de virtualización. 
+Todos los miembros de Devide-Giratina-Almacenamiento han utilizado una propia máquina virtual con Ubuntu Desktop 18.04.3 LTS, para ello hemos usado la versión 6.1.2 de VirtualBox como software de virtualización. 
 
 Se eligió esta opción ya que todos los miembros tenemos un equipo con Windows 10 como sistema operativo nativo excepto uno que tenia Mac OS.
 
@@ -318,13 +319,14 @@ Como IDE hemos usado la versión 1.41 de Visual Studio Code, ya que la mayoría 
 
 Para empezar a trabajar, una vez iniciada la maquina Ubuntu y tener todo lo nombrado anteriormente instalado, se necesitarán seguir los siguientes pasos:
 
-1. Crear el entorno virtual y se activa con source /bin/activate
-2. Clonar el repositorio Git a la carpeta correspondiente.
-3. Instalar las dependencias del proyecto `pip3 install -r requirements.txt`
-4. Para crear nuestra base de datos y el usuario seguimos los siguientes comandos: `sudo su -postgres`, `psql-c "createuserdecide with password'decide'"` y `psql-c "createdatabasedecide ownerdecide"`
-5. Migrar la base de datos `python3 manage.py migrate` 
-6. Crear un super usuario `python3 manage.py createsuperuser`
-7. Ejecutar los modulos `python3 manage.py runserver`
+1. Clonar el repositorio Git a la carpeta correspondiente.
+2. Instalar las dependencias del proyecto `pip3 install -r requirements.txt`
+3. Para crear nuestra base de datos y el usuario seguimos los siguientes comandos: `sudo su -postgres`, `psql-c "createuserdecide with password'decide'"` y `psql-c "createdatabasedecide ownerdecide"`
+4. Crear el archivo local_settings.py, basandonos en el de ejemplo que esta ya en el repositorio.
+5. Modificar las url del local_setting.py, para una posterior ejecuccion en el propio entorno.
+6. Migrar la base de datos `python3 manage.py migrate` 
+7. Crear un super usuario `python3 manage.py createsuperuser`
+8. Ejecutar los modulos `python3 manage.py runserver`
 
 ## Gestión de incidencias
 
@@ -453,7 +455,7 @@ No hemos necesitado instalar más paquetes, ya que muchas de las funciones viene
 
 Además de los paquetes, hace falta incluir la versión del mismo que se ha utilizado para los desarrollos, ya que, de especificar el paquete sin su versión, en futuras actualizaciones es posible que el comportamiento de la utilidad deje de ser el mismo. Es por eso que en todas las importaciones que hemos hecho, incluimos las versiones. (añadiéndolas a la derecha del paquete de la siguiente manera: django-dbbackup==X.X.X, donde las X representan la versión que se desea utilizar.
 
-Hemos realizado los desarrollos en un entorno virtual, para aislar las instalaciones de nuestro propio sistema y así tener todos los procesos, paquetes y desarrollos bajo control. Al principio quisimos optar por realizar el desarrollo en contenedores de Docker, pero debido a la dificultad añadida que suponía, además de que consumía más tiempo (por entender el uso de la tecnología y aplicar los conocimientos), dejamos para el despliegue final el utilizar Docker (tener la aplicación ya finalizada en Docker como prueba de su funcionamiento).
+Hemos realizado los desarrollos en un entorno local, para aislar las instalaciones de nuestro propio sistema y así tener todos los procesos, paquetes y desarrollos bajo control. Al principio quisimos optar por realizar el desarrollo en contenedores de Docker, pero debido a la dificultad añadida que suponía, además de que consumía más tiempo (por entender el uso de la tecnología y aplicar los conocimientos), dejamos para el despliegue final el utilizar Docker (tener la aplicación ya finalizada en Docker como prueba de su funcionamiento).
 
 En lo referente a la integración continua, para la realización de los tests, primero utilizamos los tests integrados en Django para comprobar que los módulos funcionan correctamente, además de la funcionalidad base de la aplicación. Para la ejecución de los tests, lanzamos el siguiente comando en la consola Linux, en la carpeta de nuestro proyecto:
 
@@ -535,7 +537,7 @@ Nosotros, al tener un fork de este proyecto, se nos concede esta misma licencia.
 
 ## Gestión de despliegue
 
-Como se comentó anteriormente, para la etapa de desarrollo la aplicación se desplegó en un entorno virtual (virtualenv) para poder ir probando en un servidor local las modificaciones que se iban realizando en el código en tiempo real.
+Como se comentó anteriormente, para la etapa de desarrollo la aplicación se desplegó en un entorno local para poder ir probando en un servidor local las modificaciones que se iban realizando en el código en tiempo real.
 
 Esto se ha hecho así para comprobar de inmediato y revertir si fuera necesario, ya que se han modificado áreas críticas del proyecto (la base de datos y algunas áreas del módulo de visualización, además de añadir una página principal).
 
@@ -549,9 +551,9 @@ Por último, para el despliegue en productivo, lo hicimos en Heroku ya cuando Tr
 
 Cabe destacar, como se hizo anteriormente, que al ser una cuenta gratuita de Heroku, el rendimiento de la app es muy deficiente, en algunos casos siendo hasta imposible el interactuar con ella. Esto no es indicativo de que la aplicación no funcione por culpa de errores de desarrollo, sino que simplemente que la capacidad de Heroku es muy limitada para nuestro tipo de cuenta.
 
-En total, se han hecho 3 tipos de despliegue: uno en local, en un entorno virtual (utilizado para el desarrollo, a cargo de cada uno) otro en el repositorio para Travis y Codacy (utilizado por aquellas personas que ejecuten pruebas de código y de funcionamiento de la aplicación) y por último, un despliegue en productivo ejecutado por Ángel tras hacer merge con todas las ramas, ya con la aplicación completamente operativa y funcional.
+En total, se han hecho 3 tipos de despliegue: uno en local(utilizado para el desarrollo, a cargo de cada uno), otro en el repositorio para Travis y Codacy (utilizado por aquellas personas que ejecuten pruebas de código y de funcionamiento de la aplicación) y por último, un despliegue en productivo ejecutado por Ángel tras hacer merge con todas las ramas, ya con la aplicación completamente operativa y funcional.
 
-El orden de los despliegues es ese mismo: local en entorno virtual, Travis/Codacy y por último, productivo. Es imperativo haber realizado los anteriores antes de pasar al siguiente, como mínimo, para haber comprobado el funcionamiento de la aplicación.
+El orden de los despliegues es ese mismo: en local, Travis/Codacy y por último, productivo. Es imperativo haber realizado los anteriores antes de pasar al siguiente, como mínimo, para haber comprobado el funcionamiento de la aplicación.
 
 Toda la gestión del despliegue fue aprobada por los miembros antes de la etapa del desarrollo, y después de conocer las herramientas a utilizar.
 
