@@ -346,14 +346,16 @@ Como IDE hemos usado la versión 1.41 de Visual Studio Code, ya que la mayoría 
 
 Para empezar a trabajar, una vez iniciada la maquina Ubuntu y tener todo lo nombrado anteriormente instalado, se necesitarán seguir los siguientes pasos:
 
-1. Clonar el repositorio Git a la carpeta correspondiente.
-2. Instalar las dependencias del proyecto `pip3 install -r requirements.txt`
-3. Para crear nuestra base de datos y el usuario seguimos los siguientes comandos: `sudo su -postgres`, `psql-c "createuserdecide with password'decide'"` y `psql-c "createdatabasedecide ownerdecide"`
-4. Crear el archivo local_settings.py, basandonos en el de ejemplo que esta ya en el repositorio.
-5. Modificar las url del local_setting.py, para una posterior ejecuccion en el propio entorno.
-6. Migrar la base de datos `python3 manage.py migrate` 
-7. Crear un super usuario `python3 manage.py createsuperuser`
-8. Ejecutar los modulos `python3 manage.py runserver`
+1. Crear un entorno virtual con el comando `python3 -m venv nombreDeEntorno`
+2. Cargamos el entorno virtual ejecutando `source ruta/hacia/bin/activate`
+3. Clonar el repositorio Git a la carpeta correspondiente.
+4. Instalar las dependencias del proyecto `pip3 install -r requirements.txt`
+5. Para crear nuestra base de datos y el usuario seguimos los siguientes comandos: `sudo su -postgres`, `psql-c "createuserdecide with password'decide'"` y `psql-c "createdatabasedecide ownerdecide"`
+6. Crear el archivo local_settings.py, basandonos en el de ejemplo que esta ya en el repositorio.
+7. Modificar las url del local_setting.py, para una posterior ejecuccion en el propio entorno.
+8. Migrar la base de datos `python3 manage.py migrate` 
+9. Crear un super usuario `python3 manage.py createsuperuser`
+10. Ejecutar los modulos `python3 manage.py runserver`
 
 ## Gestión de incidencias
 
