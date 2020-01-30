@@ -147,7 +147,7 @@ Debido a la baja inesperada de Gonzalo Trabado, David Morales pasa del equipo qu
 
 | Miembros del equipo | Horas | Commits | LoC | Tests | Issues | Descripción |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-|  Ángel González Pérez | 39 | 56 |  | 4 | 4 | Creación de un sistema automático y manual de copias de seguridad | 
+|  Ángel González Pérez | 39 | 56 | 182 | 4 | 4 | Creación de un sistema automático y manual de copias de seguridad | 
 | David Morales Llucia  |  |  |  |  |  |  | 
 | Roger Queralt Prunera  | 50 |  |  |  | 2 | Evitar votar multiples veces, vista para el cambio de voto por el mismo usuario | 
 | Luis Rodríguez Vidosa  | ~ |  |  |  |  |  | 
