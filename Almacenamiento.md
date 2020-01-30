@@ -148,9 +148,9 @@ Debido a la baja inesperada de Gonzalo Trabado, David Morales pasa del equipo qu
 | Miembros del equipo | Horas | Commits | LoC | Tests | Issues | Descripción |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 |  Ángel González Pérez | 39 | 10 | 182 | 4 | 4 | Creación de un sistema automático y manual de copias de seguridad | 
-| David Morales Llucia  |  |  |  |  |  |  | 
+| David Morales Llucia  | ~ | ~ | ~ | ~ | ~ | ~ | 
 | Roger Queralt Prunera  | 50 | 9 | 203 | "2" | 2 | Evitar votar multiples veces, vista para el cambio de voto por el mismo usuario | 
-| Luis Rodríguez Vidosa  | ~ |  |  |  |  |  | 
+| Luis Rodríguez Vidosa  | ~ | ~ | ~ | ~ | ~ | ~ | 
 | David Sánchez Benaiges | 45 | 8 | 185 | 1 | 3 | Creación de una homepage, augmento de datos almacenados en el voto, cambio de vista del panel de votos | 
 
 "Tests diseñados pero no implementados"
@@ -346,8 +346,8 @@ Como IDE hemos usado la versión 1.41 de Visual Studio Code, ya que la mayoría 
 
 Para empezar a trabajar, una vez iniciada la maquina Ubuntu y tener todo lo nombrado anteriormente instalado, se necesitarán seguir los siguientes pasos:
 
-1. Crear un entorno virtual con el comando `python3 -m venv nombreDeEntorno`
-2. Cargamos el entorno virtual ejecutando `source ruta/hacia/bin/activate`
+1. Crear un entorno virtual con el comando `python3 -m venv nombreEntorno`
+2. Cargamos el entorno virtual ejecutando `source nombreEntorno/bin/activate`
 3. Clonar el repositorio Git a la carpeta correspondiente.
 4. Instalar las dependencias del proyecto `pip3 install -r requirements.txt`
 5. Para crear nuestra base de datos y el usuario seguimos los siguientes comandos: `sudo su -postgres`, `psql-c "createuserdecide with password'decide'"` y `psql-c "createdatabasedecide ownerdecide"`
