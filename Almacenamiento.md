@@ -156,7 +156,7 @@ Debido a la baja inesperada de Gonzalo Trabado, David Morales pasa del equipo qu
 
 ### Integración con otros equipos
 
-* Decide-Giratina-Visualización: En una de las reuniones organizadas en las horas de teoría de la asignatura, llegamos a un acuerdo con su equipo, ya que nos pidieron que necesitaban la recepción de más atributos sobre los votos para realizar una posterior visualización de estos. Como el sexo, la edad, la dirección IP, la ciudad y la hora en que se realiza el voto. Una vez apalabrado se creó una plantilla para formalizar el acuerdo, la cual se aceptó por el resto de los módulos a través del grupo de “Telegram”, y como se ve fue aceptado por las partes implicadas. Como se puede ver en Anexo.
+* Decide-Giratina-Visualización: En una de las reuniones organizadas en las horas de teoría de la asignatura, llegamos a un acuerdo con su equipo, ya que nos pidieron que necesitaban la recepción de más atributos sobre los votos para realizar una posterior visualización de estos. Como el sexo, la edad, la dirección IP, la ciudad y la hora en que se realiza el voto. Una vez apalabrado se creó una plantilla para formalizar el acuerdo, la cual se aceptó por el resto de los módulos a través del grupo de “Telegram”, y como se ve fue aceptado por las partes implicadas. Como se puede ver en ([Anexo 3](https://drive.google.com/open?id=1rJDNDgngi6zmr_GXgaQIlcC9zv-8w5bT)).
 
 Siguiendo el diagrama de módulos de la aplicación, vimos que dependemos directamente de cabina y votación, en nuestra organización solo disponíamos de uno de estos módulos.
 
