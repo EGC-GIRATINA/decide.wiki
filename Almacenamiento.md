@@ -9,11 +9,11 @@
 
 ## Miembros del equipo
 
-* Ángel González Pérez (9)
-* David Morales Llucia (7)
-* Roger Queralt Prunera (10)
-* Luis Rodríguez Vidosa (2)
-* David Sánchez Benaiges (10)
+* [González Pérez, Ángel ](https://github.com/anggonper3) (9)
+* [Morales Llucia, David](https://github.com/dml1994) (7)
+* [Queralt Prunera, Roger ](https://github.com/Rogerqueralt) (10)
+* [Rodríguez Vidosa, Luis ](https://github.com/luirodvid) (2)
+* [Sánchez Benaiges, David ](https://github.com/davidsb94)(10)
 * Gonzalo Trabado García (abandonó en diciembre)
 
 ## Enlaces de interés
